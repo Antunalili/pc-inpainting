@@ -1,0 +1,8 @@
+PC autoencoder trained 3000 steps in 35.0s (clean targets, no masks)
+round-trip (0% missing) acc = 0.9680  mse = 0.00000
+
+keep  pc_acc  miss_mse  zero_mse
+0.30  0.8420   0.0588    0.1028
+0.50  0.9320   0.0440    0.1029
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\inpaint_long_30.png
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\inpaint_long_50.png

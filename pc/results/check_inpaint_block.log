@@ -1,0 +1,37 @@
+PC trained 600 steps in 7.8s (clean only, no masks)
+PC trained 3000 steps in 39.5s (clean only, no masks)
+clean test acc (2000 imgs) = 0.9455
+round-trip control (0% missing) acc = 0.9680
+BP retrained on center10 in 10.2s (extra training)
+BP retrained on center14 in 10.2s (extra training)
+BP retrained on right_half in 10.2s (extra training)
+
+=== center10  (missing 12.8%) ===
+reader    acc(mean+-std, 3x500)      miss_mse
+bp_zero    0.387+-0.027            0.3190
+bp_masked  0.896+-0.005            (zero fill)
+bp_tta     0.391+-0.024            0.3394
+pc600      0.489+-0.038            0.2475
+pc3000     0.422+-0.026            0.2898
+bp_tta cost 3.03s / 1500 imgs (2.0 ms each); pc 0 extra
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\block_center10.png  (rows: original | visible | bp_tta | pc3000)
+
+=== center14  (missing 25.0%) ===
+reader    acc(mean+-std, 3x500)      miss_mse
+bp_zero    0.287+-0.019            0.2824
+bp_masked  0.801+-0.016            (zero fill)
+bp_tta     0.285+-0.017            0.3160
+pc600      0.347+-0.022            0.2162
+pc3000     0.301+-0.020            0.2579
+bp_tta cost 3.25s / 1500 imgs (2.2 ms each); pc 0 extra
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\block_center14.png  (rows: original | visible | bp_tta | pc3000)
+
+=== right_half  (missing 50.0%) ===
+reader    acc(mean+-std, 3x500)      miss_mse
+bp_zero    0.599+-0.035            0.1151
+bp_masked  0.909+-0.003            (zero fill)
+bp_tta     0.593+-0.034            0.2106
+pc600      0.532+-0.050            0.0856
+pc3000     0.573+-0.041            0.1052
+bp_tta cost 2.90s / 1500 imgs (1.9 ms each); pc 0 extra
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\block_right_half.png  (rows: original | visible | bp_tta | pc3000)

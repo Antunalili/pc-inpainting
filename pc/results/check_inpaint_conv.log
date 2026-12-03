@@ -1,0 +1,38 @@
+PC trained 600 steps in 8.1s (clean only)
+PC trained 3000 steps in 39.9s (clean only)
+clean test acc (2000 imgs) = 0.9455
+conv_clean  2 epochs in 11.3s (clean only, no masks)
+conv_rand   2 epochs in 11.7s (random 50% pixel holes)
+conv_center10    2 epochs in 13.0s (exact block mask)
+conv_center14    2 epochs in 11.4s (exact block mask)
+conv_right_half  2 epochs in 10.9s (exact block mask)
+
+=== center10  (missing 12.8%) ===
+reader      acc(mean+-std, 3x500)     miss_mse
+zero        0.387+-0.027          0.3190
+conv_clean  0.404+-0.031          0.2927
+conv_rand   0.471+-0.034          0.2470
+conv_kind   0.881+-0.018          0.0780
+pc600       0.489+-0.038          0.2475
+pc3000      0.422+-0.026          0.2898
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\conv_center10.png  (rows: original | visible | conv_kind | conv_clean | pc3000)
+
+=== center14  (missing 25.0%) ===
+reader      acc(mean+-std, 3x500)     miss_mse
+zero        0.287+-0.019          0.2824
+conv_clean  0.289+-0.015          0.2732
+conv_rand   0.284+-0.014          0.2639
+conv_kind   0.783+-0.011          0.0859
+pc600       0.347+-0.022          0.2162
+pc3000      0.301+-0.020          0.2579
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\conv_center14.png  (rows: original | visible | conv_kind | conv_clean | pc3000)
+
+=== right_half  (missing 50.0%) ===
+reader      acc(mean+-std, 3x500)     miss_mse
+zero        0.599+-0.035          0.1151
+conv_clean  0.623+-0.038          0.1112
+conv_rand   0.673+-0.025          0.1019
+conv_kind   0.891+-0.011          0.0366
+pc600       0.532+-0.050          0.0856
+pc3000      0.573+-0.041          0.1052
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\conv_right_half.png  (rows: original | visible | conv_kind | conv_clean | pc3000)

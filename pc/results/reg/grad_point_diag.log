@@ -1,0 +1,12 @@
+=== gradient-point diagnostic (BP checkpoints, sigma=0.20) ===
+Bayes test R^2 = 0.9575  T_infer=200  ilr=0.02  batch=512
+  checkpoint 0.5   step=100 bp_train=0.6479 bp_test=0.6509  D=0.0973 C_W1=1.0000 C_W2=0.9692 C=0.9846
+  checkpoint 0.7   step=125 bp_train=0.7633 bp_test=0.7637  D=0.0702 C_W1=1.0000 C_W2=0.9589 C=0.9795
+  checkpoint 0.9   step=1125 bp_train=0.9019 bp_test=0.9005  D=0.0347 C_W1=1.0000 C_W2=0.9429 C=0.9715
+  BP final step=6000 train=0.9274 test=0.9279
+
+resolution gate (BP final, delete 10/20 units x5):
+  base test R^2=0.9279  deltas=1.7353, 1.4749, 0.6294, 1.2863, 0.6930
+  mean=1.1638 std=0.4862 std/|mean|=0.418 range=1.1060  (a)range>0.02:True (b)ratio>0.3:True  gate=PASS
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\grad_point_diag.png
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\grad_point_diag.csv

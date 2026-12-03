@@ -1,0 +1,6 @@
+START 10:09:40
+H2= 4 steps= 8000: A=0.220 (min 0.187) active=0.259 r2norm=0.97  (54s)
+H2= 4 steps=15000: A=0.165 (min 0.077) active=0.114 r2norm=0.32  (99s)
+H2= 8 steps= 8000: A=0.629 (min 0.312) active=0.470 r2norm=2.60  (54s)
+H2= 8 steps=15000: A=0.470 (min 0.256) active=0.459 r2norm=3.19  (102s)
+DONE

@@ -1,0 +1,9 @@
+AE trained in 7.0s
+classifier trained in 9.8s
+classifier clean test acc = 0.9455
+
+keep   acc_visible   acc_completion   miss_mse   zero_mse
+0.30   0.8400        0.6667           0.0435   0.1025
+0.50   0.9300        0.9300           0.0297   0.1027
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\inpaint_pairs_30.png
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\inpaint_pairs_50.png

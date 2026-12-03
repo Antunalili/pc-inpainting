@@ -1,0 +1,176 @@
+=== H10 recoverable fraction (sigma=0.20) ===
+Bayes test R^2=0.9575  K=20  N_train=20000  N_test=5000  seeds=(0, 1, 2)
+recovery=(dL_frozen-dL_opt)/dL_frozen ; refit on TRAIN, eval on TEST
+recovery undefined (NaN) when dL_frozen < 1e-06
+
+--- BP seed=0 ---
+  base_mse=7.390578e-02  refit_full_mse=7.218635e-02  delta_full=-1.719e-03
+  recovery median=0.834  q25=0.617  q75=0.897  valid=20  nan=0
+  recovery >0.8: 12 (60.0%)   <0.2: 0 (0.0%)
+  rho(U_flux, dL_frozen)=+0.938  rho(U_flux, dL_opt)=+0.773  rho(dL_frozen, dL_opt)=+0.868
+  dL_frozen min/med/max=2.503e-03/6.663e-02/3.733e-01  dL_opt min/med/max=-7.318e-04/1.616e-02/6.756e-02
+  ascii histogram (recovery, 10 bins):
+    [-0.20,-0.06)   0 
+    [-0.06,+0.08)   0 
+    [+0.08,+0.22)   0 
+    [+0.22,+0.36)   0 
+    [+0.36,+0.50)   3 ###############
+    [+0.50,+0.64)   4 ####################
+    [+0.64,+0.78)   1 #####
+    [+0.78,+0.92)   8 ########################################
+    [+0.92,+1.06)   4 ####################
+    [+1.06,+1.20)   0 
+
+--- BP seed=1 ---
+  base_mse=8.263720e-02  refit_full_mse=8.087560e-02  delta_full=-1.762e-03
+  recovery median=0.861  q25=0.754  q75=0.940  valid=20  nan=0
+  recovery >0.8: 13 (65.0%)   <0.2: 0 (0.0%)
+  rho(U_flux, dL_frozen)=+0.907  rho(U_flux, dL_opt)=+0.788  rho(dL_frozen, dL_opt)=+0.811
+  dL_frozen min/med/max=2.426e-03/7.178e-02/3.489e-01  dL_opt min/med/max=-7.297e-04/9.190e-03/7.738e-02
+  ascii histogram (recovery, 10 bins):
+    [-0.20,-0.06)   0 
+    [-0.06,+0.08)   0 
+    [+0.08,+0.22)   0 
+    [+0.22,+0.36)   0 
+    [+0.36,+0.50)   1 ######
+    [+0.50,+0.64)   2 ###########
+    [+0.64,+0.78)   3 #################
+    [+0.78,+0.92)   7 ########################################
+    [+0.92,+1.06)   6 ##################################
+    [+1.06,+1.20)   1 ######
+
+--- BP seed=2 ---
+  base_mse=8.163566e-02  refit_full_mse=8.061823e-02  delta_full=-1.017e-03
+  recovery median=0.827  q25=0.694  q75=0.911  valid=20  nan=0
+  recovery >0.8: 11 (55.0%)   <0.2: 0 (0.0%)
+  rho(U_flux, dL_frozen)=+0.922  rho(U_flux, dL_opt)=+0.750  rho(dL_frozen, dL_opt)=+0.860
+  dL_frozen min/med/max=6.447e-03/4.411e-02/3.251e-01  dL_opt min/med/max=-1.472e-04/8.956e-03/7.740e-02
+  ascii histogram (recovery, 10 bins):
+    [-0.20,-0.06)   0 
+    [-0.06,+0.08)   0 
+    [+0.08,+0.22)   0 
+    [+0.22,+0.36)   0 
+    [+0.36,+0.50)   2 #########
+    [+0.50,+0.64)   2 #########
+    [+0.64,+0.78)   3 #############
+    [+0.78,+0.92)   9 ########################################
+    [+0.92,+1.06)   4 ##################
+    [+1.06,+1.20)   0 
+
+--- PC_ADAM seed=0 ---
+  base_mse=9.864091e-02  refit_full_mse=8.797194e-02  delta_full=-1.067e-02
+  recovery median=1.011  q25=0.790  q75=1.175  valid=19  nan=1
+  recovery >0.8: 14 (73.7%)   <0.2: 0 (0.0%)
+  rho(U_flux, dL_frozen)=+0.953  rho(U_flux, dL_opt)=+0.319  rho(dL_frozen, dL_opt)=+0.377
+  NaN recovery units (dL_frozen<1e-06): [13]
+  dL_frozen min/med/max=-1.442e-03/6.898e-02/9.220e-01  dL_opt min/med/max=-1.092e-02/-1.901e-03/1.036e-01
+  ascii histogram (recovery, 10 bins):
+    [-0.20,+16.58)  18 ########################################
+    [+16.58,+33.37)   0 
+    [+33.37,+50.15)   0 
+    [+50.15,+66.93)   0 
+    [+66.93,+83.72)   0 
+    [+83.72,+100.50)   0 
+    [+100.50,+117.29)   0 
+    [+117.29,+134.07)   0 
+    [+134.07,+150.85)   0 
+    [+150.85,+167.64)   1 ##
+
+--- PC_ADAM seed=1 ---
+  base_mse=9.336451e-02  refit_full_mse=8.784777e-02  delta_full=-5.517e-03
+  recovery median=0.901  q25=0.792  q75=1.003  valid=20  nan=0
+  recovery >0.8: 15 (75.0%)   <0.2: 0 (0.0%)
+  rho(U_flux, dL_frozen)=+0.961  rho(U_flux, dL_opt)=+0.296  rho(dL_frozen, dL_opt)=+0.290
+  dL_frozen min/med/max=2.853e-03/1.724e-01/1.707e+00  dL_opt min/med/max=-5.300e-03/4.456e-03/1.230e-01
+  ascii histogram (recovery, 10 bins):
+    [-0.20,+0.07)   0 
+    [+0.07,+0.34)   0 
+    [+0.34,+0.62)   1 ####
+    [+0.62,+0.89)   8 ####################################
+    [+0.89,+1.16)   9 ########################################
+    [+1.16,+1.43)   0 
+    [+1.43,+1.71)   0 
+    [+1.71,+1.98)   1 ####
+    [+1.98,+2.25)   0 
+    [+2.25,+2.52)   1 ####
+
+--- PC_ADAM seed=2 ---
+  base_mse=1.024203e-01  refit_full_mse=9.331869e-02  delta_full=-9.102e-03
+  recovery median=0.987  q25=0.780  q75=1.149  valid=20  nan=0
+  recovery >0.8: 14 (70.0%)   <0.2: 0 (0.0%)
+  rho(U_flux, dL_frozen)=+0.938  rho(U_flux, dL_opt)=+0.414  rho(dL_frozen, dL_opt)=+0.466
+  dL_frozen min/med/max=4.348e-03/7.577e-02/2.015e+00  dL_opt min/med/max=-9.299e-03/2.517e-03/6.417e-02
+  ascii histogram (recovery, 10 bins):
+    [-0.20,+0.06)   0 
+    [+0.06,+0.33)   0 
+    [+0.33,+0.59)   0 
+    [+0.59,+0.85)   7 ###################################
+    [+0.85,+1.12)   8 ########################################
+    [+1.12,+1.38)   1 #####
+    [+1.38,+1.64)   2 ##########
+    [+1.64,+1.91)   0 
+    [+1.91,+2.17)   1 #####
+    [+2.17,+2.43)   1 #####
+
+=== aggregate over seeds (mean +- std) ===
+  BP       rec_med=0.840+-0.018  >0.8=0.60+-0.05  <0.2=0.00+-0.00  rho_ff=+0.922+-0.016  rho_fo=+0.770+-0.019  rho_rank=+0.846+-0.031  delta_full=-1.499e-03+-4.180e-04
+  PC_ADAM  rec_med=0.966+-0.058  >0.8=0.73+-0.03  <0.2=0.00+-0.00  rho_ff=+0.951+-0.011  rho_fo=+0.343+-0.062  rho_rank=+0.378+-0.088  delta_full=-8.429e-03+-2.641e-03
+
+=== total table ===
+net/seed   | rec_med | >0.8 frac | rho(U_flux,frozen) | rho(U_flux,opt) | rho(frozen,opt)
+BP        0 |  0.834  |      0.60 |            +0.938 |         +0.773 |         +0.868
+BP        1 |  0.861  |      0.65 |            +0.907 |         +0.788 |         +0.811
+BP        2 |  0.827  |      0.55 |            +0.922 |         +0.750 |         +0.860
+PC_ADAM   0 |  1.011  |      0.74 |            +0.953 |         +0.319 |         +0.377
+PC_ADAM   1 |  0.901  |      0.75 |            +0.961 |         +0.296 |         +0.290
+PC_ADAM   2 |  0.987  |      0.70 |            +0.938 |         +0.414 |         +0.466
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\recovery.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\recovery_summary.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\recovery_aggregate.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\recovery_hist.png
+
+=== robust histograms (fixed bins -0.2..+1.6) ===
+recovery>1 means the refit beats the frozen baseline; it is inflated by delta_full<0.
+  BP       seed=0  n=20  median=0.834  q25=0.617  q75=0.897  >1: 1  >1.6: 0  <0: 0
+  BP       seed=1  n=20  median=0.861  q25=0.754  q75=0.940  >1: 2  >1.6: 0  <0: 0
+  BP       seed=2  n=20  median=0.827  q25=0.694  q75=0.911  >1: 1  >1.6: 0  <0: 0
+  PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
+  PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
+  PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0
+
+=== robust histograms (fixed bins -0.2..+1.6) ===
+recovery>1 means the refit beats the frozen baseline; it is inflated by delta_full<0.
+  BP       seed=0  n=20  median=0.834  q25=0.617  q75=0.897  >1: 1  >1.6: 0  <0: 0
+  BP       seed=1  n=20  median=0.861  q25=0.754  q75=0.940  >1: 2  >1.6: 0  <0: 0
+  BP       seed=2  n=20  median=0.827  q25=0.694  q75=0.911  >1: 1  >1.6: 0  <0: 0
+  PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
+  PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
+  PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0
+
+=== robust histograms (fixed bins -0.2..+1.6) ===
+recovery>1 means the refit beats the frozen baseline; it is inflated by delta_full<0.
+  BP       seed=0  n=20  median=0.834  q25=0.617  q75=0.897  >1: 1  >1.6: 0  <0: 0
+  BP       seed=1  n=20  median=0.861  q25=0.754  q75=0.940  >1: 2  >1.6: 0  <0: 0
+  BP       seed=2  n=20  median=0.827  q25=0.694  q75=0.911  >1: 1  >1.6: 0  <0: 0
+  PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
+  PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
+  PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0
+
+=== robust histograms (fixed bins -0.2..+1.6) ===
+recovery>1 means the refit beats the frozen baseline; it is inflated by delta_full<0.
+  BP       seed=0  n=20  median=0.834  q25=0.617  q75=0.897  >1: 1  >1.6: 0  <0: 0
+  BP       seed=1  n=20  median=0.861  q25=0.754  q75=0.940  >1: 2  >1.6: 0  <0: 0
+  BP       seed=2  n=20  median=0.827  q25=0.694  q75=0.911  >1: 1  >1.6: 0  <0: 0
+  PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
+  PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
+  PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0
+
+=== robust histograms (fixed bins -0.2..+1.6) ===
+recovery>1 means the refit beats the frozen baseline; it is inflated by delta_full<0.
+  BP       seed=0  n=20  median=0.834  q25=0.617  q75=0.897  >1: 1  >1.6: 0  <0: 0
+  BP       seed=1  n=20  median=0.861  q25=0.754  q75=0.940  >1: 2  >1.6: 0  <0: 0
+  BP       seed=2  n=20  median=0.827  q25=0.694  q75=0.911  >1: 1  >1.6: 0  <0: 0
+  PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
+  PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
+  PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0

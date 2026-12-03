@@ -1,0 +1,16 @@
+PC autoencoder trained 600 steps in 7.0s (clean targets, no masks)
+PC autoencoder trained 3000 steps in 35.0s (same recipe)
+plain BP classifier trained in 10.0s
+clean test acc = 0.9455
+PC round-trip (600 steps) acc = 0.9680  mse = 0.00000
+PC round-trip (3000 steps) acc = 0.9680  mse = 0.00000
+BP retrained on keep=0.30 masks in 10.5s (extra training, 2 epochs)
+BP retrained on keep=0.50 masks in 10.4s (extra training, 2 epochs)
+
+keep  bp_zero  bp_masked  bp_tta  pc600  pc3000 | mse_zero  mse_tta  mse_pc600  mse_pc3000
+0.30  0.8280    0.8620     0.7960  0.6800  0.8420   | 0.1028    0.1768    0.0435     0.0588
+      bp_tta cost 0.9s / 500 imgs (1.7 ms each); pc cost 0 extra
+0.50  0.9060    0.9240     0.9080  0.9160  0.9320   | 0.1029    0.1802    0.0300     0.0440
+      bp_tta cost 0.9s / 500 imgs (1.8 ms each); pc cost 0 extra
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\compare_bp_pc_30.png  (rows: original | visible | bp_tta | pc)
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\compare_bp_pc_50.png  (rows: original | visible | bp_tta | pc)

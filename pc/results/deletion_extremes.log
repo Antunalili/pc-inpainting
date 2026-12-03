@@ -1,0 +1,21 @@
+=== test A: structural deletion extremes ===
+model=SEED=0, readers=READER_SEED=3026, random_units=RANDOM_UNITS_SEED=3027
+settling T=12, INF_LR=0.1; checkpoint=pc_ae.pt
+eval set: N=2000 (sample_idx.npy, stage-1 sample)
+unit test ok: 0-drop allclose(atol=1e-6); params 402448 -> 400879 after one deletion
+mlp reader trained in 9.8s
+knn5 refs=10000 in 1.5s
+cnn reader trained in 19.2s
+baseline: mse=0.005792  mlp=0.9565  knn5=0.9485  cnn=0.9735
+group high done (8.9s elapsed)
+group low done (17.3s elapsed)
+group random done (25.6s elapsed)
+
+mean / std(ddof=1) / median of deltas (deleted - baseline)
+group   delta_mse  delta_acc_mlp  delta_acc_knn5  delta_acc_cnn
+high    +0.000700/0.000287/+0.000681  -0.000425/0.001749/+0.000000  -0.001375/0.001739/-0.001500  -0.000500/0.001051/-0.000500
+low     +0.000006/0.000001/+0.000006  +0.000000/0.000000/+0.000000  +0.000275/0.000255/+0.000500  -0.000100/0.000308/+0.000000
+random  +0.000331/0.000227/+0.000327  +0.000075/0.001030/+0.000000  -0.000625/0.001468/-0.000500  -0.000400/0.001008/+0.000000
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\deletion_extremes.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\deletion_extremes.log

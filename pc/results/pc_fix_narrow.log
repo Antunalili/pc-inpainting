@@ -1,0 +1,8 @@
+START 09:59:07
+lr_step=0.01 H2= 4: A=0.255 (min 0.254) active=0.000 r2norm=0.00  (36s)
+lr_step=0.01 H2= 8: A=0.255 (min 0.254) active=0.000 r2norm=0.00  (38s)
+lr_step=0.01 H2=32: A=0.220 (min 0.185) active=0.062 r2norm=39.36  (42s)
+lr_step=0.03 H2= 4: A=0.217 (min 0.181) active=0.000 r2norm=0.00  (38s)
+lr_step=0.03 H2= 8: A=0.181 (min 0.181) active=0.000 r2norm=0.00  (39s)
+lr_step=0.03 H2=32: A=0.219 (min 0.182) active=0.031 r2norm=149.77  (42s)
+DONE

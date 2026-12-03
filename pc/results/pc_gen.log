@@ -1,0 +1,10 @@
+mnist: train=60000 test=10000
+step  100  train_mse=0.0251  elapsed=  1.5s
+step  200  train_mse=0.0148  elapsed=  3.0s
+step  300  train_mse=0.0105  elapsed=  4.5s
+step  400  train_mse=0.0083  elapsed=  5.9s
+step  500  train_mse=0.0069  elapsed=  7.4s
+step  600  train_mse=0.0060  elapsed=  8.9s
+train_mse=0.0060  test_mse=0.0059
+labels: [7, 2, 1, 0, 4, 9, 5, 6]
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\mnist_recon.png

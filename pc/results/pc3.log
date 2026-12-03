@@ -1,0 +1,48 @@
+[reference] probe on RAW input features (12-dim one-hot):
+  raw->cmp    linear=1.000
+  raw->prod3  linear=0.894
+  raw->sum    linear=0.889
+
+==============================================================================
+BOTTLENECK H2 = 4
+==============================================================================
+model  A_acc |      cmp lin/mlp |    prod3 lin/mlp |      sum lin/mlp
+bp    0.999 |      0.610/0.715 |      0.864/0.944 |      0.998/0.999
+pc    0.314 |      0.749/0.764 |      0.761/0.785 |      0.365/0.398
+
+  delta PC-BP  cmp    linear = +0.139
+  delta PC-BP  cmp    mlp    = +0.049
+  delta PC-BP  prod3  linear = -0.103
+  delta PC-BP  prod3  mlp    = -0.159
+  delta PC-BP  sum    linear = -0.633
+  delta PC-BP  sum    mlp    = -0.601
+
+==============================================================================
+BOTTLENECK H2 = 8
+==============================================================================
+model  A_acc |      cmp lin/mlp |    prod3 lin/mlp |      sum lin/mlp
+bp    1.000 |      0.691/0.953 |      0.996/1.000 |      1.000/1.000
+pc    0.471 |      0.663/0.719 |      0.757/0.798 |      0.566/0.586
+
+  delta PC-BP  cmp    linear = -0.027
+  delta PC-BP  cmp    mlp    = -0.234
+  delta PC-BP  prod3  linear = -0.239
+  delta PC-BP  prod3  mlp    = -0.202
+  delta PC-BP  sum    linear = -0.434
+  delta PC-BP  sum    mlp    = -0.414
+
+==============================================================================
+BOTTLENECK H2 = 32
+==============================================================================
+model  A_acc |      cmp lin/mlp |    prod3 lin/mlp |      sum lin/mlp
+bp    1.000 |      0.996/1.000 |      1.000/1.000 |      1.000/1.000
+pc    0.998 |      0.990/1.000 |      0.996/1.000 |      1.000/1.000
+
+  delta PC-BP  cmp    linear = -0.006
+  delta PC-BP  cmp    mlp    = +0.000
+  delta PC-BP  prod3  linear = -0.004
+  delta PC-BP  prod3  mlp    = +0.000
+  delta PC-BP  sum    linear = -0.000
+  delta PC-BP  sum    mlp    = +0.000
+
+[done]

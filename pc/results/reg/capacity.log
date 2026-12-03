@@ -1,0 +1,70 @@
+=== H10b capacity sweep (sigma=0.20) ===
+Bayes test R^2=0.9575  K in (5, 10, 20, 40)  seeds=(0, 1, 2)
+recovery=(dL_frozen-dL_opt)/dL_frozen ; refit on TRAIN, eval on TEST
+recovery undefined (NaN) when dL_frozen < 1e-06
+
+--- BP  K=5 ---
+  BP       K= 5 seed=0  testR2=0.8210  base=1.8340e-01  delta_full=-1.623e-03  rec_med=0.350 (q25=0.305 q75=0.387)  >0.8=0%  <0.2=0%  rho_ff=+0.900 rho_fo=+1.000 rho_rank=+0.900
+  BP       K= 5 seed=1  testR2=0.8335  base=1.7053e-01  delta_full=-1.451e-04  rec_med=0.262 (q25=0.233 q75=0.524)  >0.8=0%  <0.2=20%  rho_ff=+0.900 rho_fo=+0.900 rho_rank=+0.800
+  BP       K= 5 seed=2  testR2=0.8341  base=1.6992e-01  delta_full=+3.714e-04  rec_med=0.278 (q25=0.257 q75=0.482)  >0.8=0%  <0.2=20%  rho_ff=+0.800 rho_fo=+0.900 rho_rank=+0.900
+
+--- PC_ADAM  K=5 ---
+  PC_ADAM  K= 5 seed=0  testR2=0.8022  base=2.0260e-01  delta_full=-4.129e-03  rec_med=0.368 (q25=0.107 q75=0.810)  >0.8=40%  <0.2=40%  rho_ff=+0.700 rho_fo=-0.600 rho_rank=-0.100
+  PC_ADAM  K= 5 seed=1  testR2=0.7997  base=2.0523e-01  delta_full=-6.189e-03  rec_med=0.324 (q25=0.308 q75=0.374)  >0.8=0%  <0.2=0%  rho_ff=+0.900 rho_fo=+1.000 rho_rank=+0.900
+  PC_ADAM  K= 5 seed=2  testR2=0.7774  base=2.2805e-01  delta_full=-2.776e-03  rec_med=0.034 (q25=0.029 q75=0.090)  >0.8=0%  <0.2=100%  rho_ff=+0.800 rho_fo=+0.800 rho_rank=+1.000
+
+--- BP  K=10 ---
+  BP       K=10 seed=0  testR2=0.8992  base=1.0328e-01  delta_full=-8.094e-04  rec_med=0.371 (q25=0.273 q75=0.447)  >0.8=0%  <0.2=0%  rho_ff=+0.782 rho_fo=+0.467 rho_rank=+0.891
+  BP       K=10 seed=1  testR2=0.9071  base=9.5181e-02  delta_full=-9.317e-04  rec_med=0.703 (q25=0.594 q75=0.802)  >0.8=30%  <0.2=0%  rho_ff=+0.842 rho_fo=+0.333 rho_rank=+0.564
+  BP       K=10 seed=2  testR2=0.9032  base=9.9159e-02  delta_full=-2.435e-04  rec_med=0.549 (q25=0.386 q75=0.691)  >0.8=0%  <0.2=10%  rho_ff=+0.927 rho_fo=+0.782 rho_rank=+0.927
+
+--- PC_ADAM  K=10 ---
+  PC_ADAM  K=10 seed=0  testR2=0.8687  base=1.3447e-01  delta_full=-2.117e-02  rec_med=0.783 (q25=0.662 q75=0.962)  >0.8=50%  <0.2=20%  rho_ff=+0.794 rho_fo=-0.418 rho_rank=-0.176
+  PC_ADAM  K=10 seed=1  testR2=0.8783  base=1.2468e-01  delta_full=-5.227e-03  rec_med=0.513 (q25=0.446 q75=0.585)  >0.8=10%  <0.2=10%  rho_ff=+0.964 rho_fo=+0.745 rho_rank=+0.818
+  PC_ADAM  K=10 seed=2  testR2=0.8827  base=1.2022e-01  delta_full=-5.394e-03  rec_med=0.433 (q25=0.211 q75=0.779)  >0.8=11%  <0.2=22%  rho_ff=+0.782 rho_fo=+0.685 rho_rank=+0.939
+    NaN recovery units (dL_frozen<1e-06): [1]
+
+--- BP  K=20 ---
+  BP       K=20 seed=0  testR2=0.9279  base=7.3906e-02  delta_full=-1.719e-03  rec_med=0.834 (q25=0.617 q75=0.897)  >0.8=60%  <0.2=0%  rho_ff=+0.938 rho_fo=+0.773 rho_rank=+0.868
+  BP       K=20 seed=1  testR2=0.9193  base=8.2637e-02  delta_full=-1.762e-03  rec_med=0.861 (q25=0.754 q75=0.940)  >0.8=65%  <0.2=0%  rho_ff=+0.907 rho_fo=+0.788 rho_rank=+0.811
+  BP       K=20 seed=2  testR2=0.9203  base=8.1636e-02  delta_full=-1.017e-03  rec_med=0.827 (q25=0.694 q75=0.911)  >0.8=55%  <0.2=0%  rho_ff=+0.922 rho_fo=+0.750 rho_rank=+0.860
+
+--- PC_ADAM  K=20 ---
+  PC_ADAM  K=20 seed=0  testR2=0.9037  base=9.8641e-02  delta_full=-1.067e-02  rec_med=1.011 (q25=0.790 q75=1.175)  >0.8=74%  <0.2=0%  rho_ff=+0.953 rho_fo=+0.319 rho_rank=+0.377
+    NaN recovery units (dL_frozen<1e-06): [13]
+  PC_ADAM  K=20 seed=1  testR2=0.9089  base=9.3365e-02  delta_full=-5.517e-03  rec_med=0.901 (q25=0.792 q75=1.003)  >0.8=75%  <0.2=0%  rho_ff=+0.961 rho_fo=+0.296 rho_rank=+0.290
+  PC_ADAM  K=20 seed=2  testR2=0.9000  base=1.0242e-01  delta_full=-9.102e-03  rec_med=0.987 (q25=0.780 q75=1.149)  >0.8=70%  <0.2=0%  rho_ff=+0.938 rho_fo=+0.414 rho_rank=+0.466
+
+--- BP  K=40 ---
+  BP       K=40 seed=0  testR2=0.9328  base=6.8872e-02  delta_full=-3.438e-03  rec_med=1.049 (q25=0.993 q75=1.367)  >0.8=100%  <0.2=0%  rho_ff=+0.842 rho_fo=+0.580 rho_rank=+0.777
+  BP       K=40 seed=1  testR2=0.9365  base=6.5068e-02  delta_full=-1.548e-03  rec_med=0.980 (q25=0.935 q75=1.109)  >0.8=92%  <0.2=0%  rho_ff=+0.937 rho_fo=+0.554 rho_rank=+0.736
+  BP       K=40 seed=2  testR2=0.9338  base=6.7801e-02  delta_full=-3.404e-03  rec_med=1.036 (q25=0.949 q75=1.482)  >0.8=100%  <0.2=0%  rho_ff=+0.947 rho_fo=+0.670 rho_rank=+0.814
+
+--- PC_ADAM  K=40 ---
+  PC_ADAM  K=40 seed=0  testR2=0.8936  base=1.0899e-01  delta_full=-2.118e-02  rec_med=1.270 (q25=1.032 q75=2.187)  >0.8=100%  <0.2=0%  rho_ff=+0.932 rho_fo=+0.617 rho_rank=+0.596
+    NaN recovery units (dL_frozen<1e-06): [8, 13, 35]
+  PC_ADAM  K=40 seed=1  testR2=0.9143  base=8.7766e-02  delta_full=-1.073e-02  rec_med=1.211 (q25=1.042 q75=3.608)  >0.8=100%  <0.2=0%  rho_ff=+0.930 rho_fo=+0.569 rho_rank=+0.564
+    NaN recovery units (dL_frozen<1e-06): [27]
+  PC_ADAM  K=40 seed=2  testR2=0.9005  base=1.0197e-01  delta_full=-2.088e-02  rec_med=1.235 (q25=1.058 q75=2.837)  >0.8=100%  <0.2=0%  rho_ff=+0.963 rho_fo=+0.116 rho_rank=+0.152
+    NaN recovery units (dL_frozen<1e-06): [3, 29]
+
+=== aggregate over seeds (mean +- std) ===
+  BP       K= 5  rec_med=0.296+-0.047  >0.8=0.00+-0.00  <0.2=0.13+-0.12  testR2=0.8296+-0.0074  delta_full=-4.66e-04+-1.0e-03  rho_ff=+0.867+-0.058  rho_fo=+0.933+-0.058  rho_rank=+0.867+-0.058
+  PC_ADAM  K= 5  rec_med=0.242+-0.181  >0.8=0.13+-0.23  <0.2=0.47+-0.50  testR2=0.7931+-0.0137  delta_full=-4.36e-03+-1.7e-03  rho_ff=+0.800+-0.100  rho_fo=+0.400+-0.872  rho_rank=+0.600+-0.608
+  BP       K=10  rec_med=0.541+-0.166  >0.8=0.10+-0.17  <0.2=0.03+-0.06  testR2=0.9032+-0.0040  delta_full=-6.62e-04+-3.7e-04  rho_ff=+0.851+-0.073  rho_fo=+0.527+-0.230  rho_rank=+0.794+-0.200
+  PC_ADAM  K=10  rec_med=0.576+-0.183  >0.8=0.24+-0.23  <0.2=0.17+-0.07  testR2=0.8766+-0.0071  delta_full=-1.06e-02+-9.2e-03  rho_ff=+0.846+-0.102  rho_fo=+0.337+-0.655  rho_rank=+0.527+-0.612
+  BP       K=20  rec_med=0.840+-0.018  >0.8=0.60+-0.05  <0.2=0.00+-0.00  testR2=0.9225+-0.0047  delta_full=-1.50e-03+-4.2e-04  rho_ff=+0.922+-0.016  rho_fo=+0.770+-0.019  rho_rank=+0.846+-0.031
+  PC_ADAM  K=20  rec_med=0.966+-0.058  >0.8=0.73+-0.03  <0.2=0.00+-0.00  testR2=0.9042+-0.0044  delta_full=-8.43e-03+-2.6e-03  rho_ff=+0.951+-0.011  rho_fo=+0.343+-0.062  rho_rank=+0.378+-0.088
+  BP       K=40  rec_med=1.022+-0.037  >0.8=0.97+-0.04  <0.2=0.00+-0.00  testR2=0.9344+-0.0019  delta_full=-2.80e-03+-1.1e-03  rho_ff=+0.909+-0.058  rho_fo=+0.601+-0.061  rho_rank=+0.775+-0.039
+  PC_ADAM  K=40  rec_med=1.239+-0.030  >0.8=1.00+-0.00  <0.2=0.00+-0.00  testR2=0.9028+-0.0106  delta_full=-1.76e-02+-5.9e-03  rho_ff=+0.942+-0.018  rho_fo=+0.434+-0.277  rho_rank=+0.437+-0.248
+
+=== recovery median vs K (mean +- std over seeds) ===
+K    | BP rec_med      | PC_ADAM rec_med
+5    |  0.296+-0.047   |  0.242+-0.181
+10   |  0.541+-0.166   |  0.576+-0.183
+20   |  0.840+-0.018   |  0.966+-0.058
+40   |  1.022+-0.037   |  1.239+-0.030
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\capacity.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\capacity_summary.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\capacity_aggregate.csv

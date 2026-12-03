@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual env
+.venv/
+
+# Editor
+.vscode/
+
+# Datasets (downloaded by torchvision; see README)
+data/
+
+# Large regenerable artifacts (checkpoints, activation dumps)
+pc/results/**/*.npy
+pc/results/**/*.pt
+
+# Terminal redirection fragments (UTF-16, no usable results)
+pc/results/final_out.txt
+pc/results/pc_result.txt
+
+# Dev-time throwaway probes (kept locally, not part of the pipeline)
+pc/_*.py
+pc/_*.txt
+pc/results/**/_probe*.log

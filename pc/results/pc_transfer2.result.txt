@@ -1,0 +1,16 @@
+seed 0: BP A=1.000 probeB=0.955 | PC A=0.997 probeB=0.967  (27s)
+seed 1: BP A=1.000 probeB=0.999 | PC A=0.997 probeB=0.976  (52s)
+seed 2: BP A=1.000 probeB=0.982 | PC A=0.999 probeB=0.998  (77s)
+seed 3: BP A=1.000 probeB=0.988 | PC A=0.996 probeB=0.988  (102s)
+seed 4: BP A=1.000 probeB=0.988 | PC A=0.999 probeB=0.986  (126s)
+
+================ AGGREGATE (mean +- std) ================
+bp_a      1.000 +- 0.000
+bp_probe  0.982 +- 0.015
+pc_a      0.998 +- 0.002
+pc_probe  0.983 +- 0.011
+
+[delta PC-BP on probeB] +0.001 | PCwins 2/5
+[task A chance] 0.143  [task B chance] 0.250
+[verdict] no meaningful difference on representation transfer
+[done] 126.4s

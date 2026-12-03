@@ -1,0 +1,90 @@
+=== multi-seed robustness (sigma=0.20) ===
+Bayes test R^2=0.9575  K=20  seeds=(0, 1, 2)  T=200  ilr=0.02  n_sig=4000
+
+--- BP ---
+  BP         seed=0 train=0.9274 test=0.9279
+  BP         seed=0 test=0.9279  gate span=1.1060 ratio=0.418 -> PASS
+    R2          sp(dR2)=+0.385 AUC=0.667  sp(dMSE)=+0.385 AUC=0.667 top5=1/5
+    unique_var  sp(dR2)=+0.629 AUC=0.787  sp(dMSE)=+0.629 AUC=0.787 top5=2/5
+    U_flux      sp(dR2)=+0.938 AUC=0.987  sp(dMSE)=+0.938 AUC=0.987 top5=4/5
+    U_saliency  sp(dR2)=+0.899 AUC=0.947  sp(dMSE)=+0.899 AUC=0.947 top5=4/5
+  BP         seed=1 train=0.9209 test=0.9193
+  BP         seed=1 test=0.9193  gate span=0.4337 ratio=0.247 -> FAIL
+    R2          sp(dR2)=+0.435 AUC=0.707  sp(dMSE)=+0.435 AUC=0.707 top5=3/5
+    unique_var  sp(dR2)=+0.475 AUC=0.667  sp(dMSE)=+0.475 AUC=0.667 top5=2/5
+    U_flux      sp(dR2)=+0.907 AUC=0.920  sp(dMSE)=+0.907 AUC=0.920 top5=4/5
+    U_saliency  sp(dR2)=+0.968 AUC=0.973  sp(dMSE)=+0.968 AUC=0.973 top5=4/5
+  BP         seed=2 train=0.9211 test=0.9203
+  BP         seed=2 test=0.9203  gate span=0.5526 ratio=0.315 -> PASS
+    R2          sp(dR2)=+0.405 AUC=0.680  sp(dMSE)=+0.405 AUC=0.680 top5=1/5
+    unique_var  sp(dR2)=+0.592 AUC=0.787  sp(dMSE)=+0.592 AUC=0.787 top5=2/5
+    U_flux      sp(dR2)=+0.922 AUC=1.000  sp(dMSE)=+0.922 AUC=1.000 top5=5/5
+    U_saliency  sp(dR2)=+0.917 AUC=1.000  sp(dMSE)=+0.917 AUC=1.000 top5=5/5
+
+--- PC_ADAM ---
+  PC_ADAM    seed=0 train=0.9033 test=0.9037
+  PC_ADAM    seed=0 test=0.9037  gate span=0.8952 ratio=0.351 -> PASS
+    R2          sp(dR2)=+0.579 AUC=0.773  sp(dMSE)=+0.579 AUC=0.773 top5=2/5
+    unique_var  sp(dR2)=+0.068 AUC=0.467  sp(dMSE)=+0.068 AUC=0.467 top5=2/5
+    U_flux      sp(dR2)=+0.959 AUC=0.973  sp(dMSE)=+0.959 AUC=0.973 top5=4/5
+    U_saliency  sp(dR2)=+0.896 AUC=0.920  sp(dMSE)=+0.896 AUC=0.920 top5=3/5
+  PC_ADAM    seed=1 train=0.9068 test=0.9089
+  PC_ADAM    seed=1 test=0.9089  gate span=1.7784 ratio=0.428 -> PASS
+    R2          sp(dR2)=+0.389 AUC=0.720  sp(dMSE)=+0.389 AUC=0.720 top5=3/5
+    unique_var  sp(dR2)=+0.021 AUC=0.413  sp(dMSE)=+0.021 AUC=0.413 top5=1/5
+    U_flux      sp(dR2)=+0.967 AUC=0.987  sp(dMSE)=+0.967 AUC=0.987 top5=4/5
+    U_saliency  sp(dR2)=+0.795 AUC=0.827  sp(dMSE)=+0.795 AUC=0.827 top5=3/5
+  PC_ADAM    seed=2 train=0.9005 test=0.9000
+  PC_ADAM    seed=2 test=0.9000  gate span=2.0375 ratio=0.588 -> PASS
+    R2          sp(dR2)=+0.623 AUC=0.880  sp(dMSE)=+0.623 AUC=0.880 top5=3/5
+    unique_var  sp(dR2)=+0.117 AUC=0.413  sp(dMSE)=+0.117 AUC=0.413 top5=0/5
+    U_flux      sp(dR2)=+0.937 AUC=0.973  sp(dMSE)=+0.937 AUC=0.973 top5=4/5
+    U_saliency  sp(dR2)=+0.764 AUC=0.933  sp(dMSE)=+0.764 AUC=0.933 top5=3/5
+
+=== aggregate over seeds (mean +- std) ===
+
+--- BP ---
+  test R^2=0.9225 +- 0.0047   gate span=0.6974 +- 0.3587   std/mean=0.327 +- 0.086
+  R2          sp(dR2)=+0.408+-0.025 AUC(dR2)=0.684+-0.020  sp(dMSE)=+0.408+-0.025 AUC(dMSE)=0.684+-0.020  top5=0.33+-0.23
+  unique_var  sp(dR2)=+0.565+-0.080 AUC(dR2)=0.747+-0.069  sp(dMSE)=+0.565+-0.080 AUC(dMSE)=0.747+-0.069  top5=0.40+-0.00
+  U_flux      sp(dR2)=+0.922+-0.016 AUC(dR2)=0.969+-0.043  sp(dMSE)=+0.922+-0.016 AUC(dMSE)=0.969+-0.043  top5=0.87+-0.12
+  U_saliency  sp(dR2)=+0.928+-0.036 AUC(dR2)=0.973+-0.027  sp(dMSE)=+0.928+-0.036 AUC(dMSE)=0.973+-0.027  top5=0.87+-0.12
+
+--- PC_ADAM ---
+  test R^2=0.9042 +- 0.0044   gate span=1.5704 +- 0.5989   std/mean=0.456 +- 0.121
+  R2          sp(dR2)=+0.530+-0.124 AUC(dR2)=0.791+-0.081  sp(dMSE)=+0.530+-0.124 AUC(dMSE)=0.791+-0.081  top5=0.53+-0.12
+  unique_var  sp(dR2)=+0.069+-0.048 AUC(dR2)=0.431+-0.031  sp(dMSE)=+0.069+-0.048 AUC(dMSE)=0.431+-0.031  top5=0.20+-0.20
+  U_flux      sp(dR2)=+0.954+-0.016 AUC(dR2)=0.978+-0.008  sp(dMSE)=+0.954+-0.016 AUC(dMSE)=0.978+-0.008  top5=0.80+-0.00
+  U_saliency  sp(dR2)=+0.819+-0.069 AUC(dR2)=0.893+-0.058  sp(dMSE)=+0.819+-0.069 AUC(dMSE)=0.893+-0.058  top5=0.60+-0.00
+
+--- BP predictors (task 1, vs dMSE) ---
+  P_exact     PearsonR2=1.0000+-0.0000 slope=1.000+-0.000  Spearman=+1.000+-0.000 AUC=1.000+-0.000
+  P_rms       PearsonR2=0.9927+-0.0025 slope=0.982+-0.014  Spearman=+0.986+-0.006 AUC=0.996+-0.008
+  P_flux_sq   PearsonR2=0.9543+-0.0202 slope=2.982+-0.129  Spearman=+0.928+-0.024 AUC=0.964+-0.038
+  P_sal       PearsonR2=0.4335+-0.3182 slope=10.648+-5.436  Spearman=+0.657+-0.098 AUC=0.831+-0.111
+
+--- PC_ADAM predictors (task 1, vs dMSE) ---
+  P_exact     PearsonR2=1.0000+-0.0000 slope=1.000+-0.000  Spearman=+1.000+-0.000 AUC=1.000+-0.000
+  P_rms       PearsonR2=0.9913+-0.0103 slope=0.961+-0.045  Spearman=+0.979+-0.003 AUC=1.000+-0.000
+  P_flux_sq   PearsonR2=0.9755+-0.0124 slope=3.666+-0.736  Spearman=+0.960+-0.005 AUC=0.978+-0.015
+  P_sal       PearsonR2=0.7811+-0.0265 slope=17.070+-9.594  Spearman=+0.821+-0.057 AUC=0.920+-0.067
+
+=== cross-seed unit-level stability (by index; exploratory) ===
+--- BP ---
+  R2            cross-seed Spearman=-0.058+-0.056  top5 overlap=0.13+-0.23
+  unique_var    cross-seed Spearman=+0.168+-0.111  top5 overlap=0.47+-0.12
+  U_flux        cross-seed Spearman=-0.023+-0.228  top5 overlap=0.07+-0.12
+  U_saliency    cross-seed Spearman=-0.048+-0.203  top5 overlap=0.13+-0.12
+  measured_dr2  cross-seed Spearman=+0.005+-0.308  top5 overlap=0.20+-0.20
+--- PC_ADAM ---
+  R2            cross-seed Spearman=+0.140+-0.463  top5 overlap=0.33+-0.23
+  unique_var    cross-seed Spearman=+0.033+-0.158  top5 overlap=0.27+-0.23
+  U_flux        cross-seed Spearman=+0.166+-0.168  top5 overlap=0.40+-0.20
+  U_saliency    cross-seed Spearman=+0.185+-0.116  top5 overlap=0.40+-0.20
+  measured_dr2  cross-seed Spearman=+0.037+-0.084  top5 overlap=0.40+-0.20
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\seed_summary.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\seed_aggregate.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\seed_predictors.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\seed_predictor_aggregate.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\seed_stability.csv

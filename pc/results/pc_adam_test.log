@@ -1,0 +1,8 @@
+START 10:06:01
+H2= 4 lr=1e-03: A=0.255 (min 0.254) active=0.312 r2norm=6.79  (21s)
+H2= 4 lr=3e-03: A=0.217 (min 0.181) active=0.250 r2norm=8.66  (19s)
+H2= 8 lr=1e-03: A=0.643 (min 0.640) active=0.328 r2norm=1.14  (21s)
+H2= 8 lr=3e-03: A=0.465 (min 0.256) active=0.212 r2norm=0.43  (20s)
+H2=32 lr=1e-03: A=0.654 (min 0.625) active=0.448 r2norm=3.75  (22s)
+H2=32 lr=3e-03: A=0.338 (min 0.313) active=0.222 r2norm=4.80  (22s)
+DONE

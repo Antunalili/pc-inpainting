@@ -1,0 +1,26 @@
+=== regression four-signal comparison (sigma=0.20) ===
+Bayes test R^2=0.9575  K=20  T=200  ilr=0.02  n_sig=4000
+BP  train=0.9274 test=0.9279  (5.2s)
+PC+Adam train=0.9125 test=0.9150  (33.3s)
+
+--- BP ---
+resolution gate: base=0.9279 deltas=[1.7353, 1.4749, 0.6294, 1.2863, 0.6930]
+  mean=1.1638 std=0.4862 std/|mean|=0.418 span=1.1060  (a)span>0.02=True (b)ratio>0.3=True -> PASS
+  BP           R2          spearman=+0.385 AUC=0.667  |  shuffle spearman=+0.016+-0.211 AUC=0.504+-0.148
+  BP           unique_var  spearman=+0.629 AUC=0.787  |  shuffle spearman=+0.011+-0.224 AUC=0.502+-0.156
+  BP           U_flux      spearman=+0.938 AUC=0.987  |  shuffle spearman=-0.022+-0.226 AUC=0.489+-0.162
+  BP           U_saliency  spearman=+0.899 AUC=0.947  |  shuffle spearman=-0.020+-0.232 AUC=0.493+-0.152
+  deletion base test R^2=0.9279  dR^2 min/med/max=0.0024/0.0650/0.3644
+
+--- PC_ADAM ---
+resolution gate: base=0.9150 deltas=[0.5050, 0.9053, 1.0336, 1.5030, 0.8219]
+  mean=0.9538 std=0.3637 std/|mean|=0.381 span=0.9981  (a)span>0.02=True (b)ratio>0.3=True -> PASS
+  PC_ADAM      R2          spearman=+0.651 AUC=0.880  |  shuffle spearman=+0.039+-0.204 AUC=0.529+-0.147
+  PC_ADAM      unique_var  spearman=+0.376 AUC=0.667  |  shuffle spearman=-0.011+-0.240 AUC=0.494+-0.156
+  PC_ADAM      U_flux      spearman=+0.907 AUC=1.000  |  shuffle spearman=+0.015+-0.224 AUC=0.502+-0.153
+  PC_ADAM      U_saliency  spearman=+0.651 AUC=0.787  |  shuffle spearman=-0.017+-0.209 AUC=0.496+-0.146
+  deletion base test R^2=0.9150  dR^2 min/med/max=0.0023/0.0749/0.3980
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\reg_four_signals.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\reg_signal_summary.csv
+appended -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\sweep_summary.csv

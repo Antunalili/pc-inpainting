@@ -1,0 +1,30 @@
+=== analytic deletion verification (sigma=0.20) ===
+Bayes test R^2=0.9575  K=20  test N=5000  dMSE target
+BP      train=0.9274 test=0.9279
+
+--- BP ---
+  base MSE=0.073906  dMSE min/med/max=0.002503/0.066634/0.373299  top-5 by measured
+  predictor      PearsonR2   slope   intercept   Spearman    AUC   resid mean/std/max
+  P_exact          1.0000   1.0000   -1.17e-09     +1.000  1.000   +1.10e-09/1.02e-08/1.85e-08
+  P_rms            0.9919   0.9965   +2.29e-03     +0.983  1.000   +1.86e-03/1.06e-02/2.08e-02
+  P_flux_sq        0.9511   2.8792   +1.47e-02     +0.955  0.987   +8.62e-02/7.90e-02/2.57e-01
+  P_sal            0.4344  10.7829   +3.99e-02     +0.662  0.867   +1.16e-01/1.13e-01/3.66e-01
+  rank check: Spearman(P_rms)=+0.983 vs Spearman(P_flux_sq)=+0.955 ; Spearman(P_rms,P_flux_sq)=+0.982
+PC+Adam train=0.9125 test=0.9150
+
+--- PC_ADAM ---
+  base MSE=0.087088  dMSE min/med/max=0.002352/0.076684/0.407739  top-5 by measured
+  predictor      PearsonR2   slope   intercept   Spearman    AUC   resid mean/std/max
+  P_exact          1.0000   1.0000   +3.56e-09     +1.000  1.000   +3.27e-09/1.15e-08/3.52e-08
+  P_rms            0.9927   0.9821   -1.96e-03     +0.989  1.000   -4.20e-03/1.18e-02/3.45e-02
+  P_flux_sq        0.9735   3.0669   +1.26e-02     +0.971  1.000   +8.53e-02/9.26e-02/2.82e-01
+  P_sal            0.1563   5.7189   +7.33e-02     +0.605  0.707   +1.12e-01/1.32e-01/4.06e-01
+  rank check: Spearman(P_rms)=+0.989 vs Spearman(P_flux_sq)=+0.971 ; Spearman(P_rms,P_flux_sq)=+0.973
+
+--- PC_ADAM infer-based bridge (vs forward dMSE) ---
+  U_flux_infer     Spearman=+0.904 AUC=1.000
+  U_saliency_infer Spearman=+0.632 AUC=0.773
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\analytic_deletion.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\analytic_summary.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\analytic_check.png

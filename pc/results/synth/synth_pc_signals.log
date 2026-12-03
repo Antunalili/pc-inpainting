@@ -1,0 +1,65 @@
+=== synth PC: four per-unit signals vs ground-truth deletion ===
+seeds=(0,)  K=20  T=24  inf_lr=0.15  bs=128  steps=12000  lr_w=0.01  clip=5.0
+data: N_train=20000 N_test=5000 data_seed=2026 sigma=0.4  monitor_every=250
+
+=== attempt 1: duplicate-noise sigma=0.4 ===
+
+--- training seed 0 ---
+step   250/12000  acc=0.289  mean|h|=0.559  act[min/med/max]=0.475/0.608/0.654  ||e_hidden||=0.5732 ||e_output||=0.4584  (0.4s)
+step   500/12000  acc=0.318  mean|h|=0.526  act[min/med/max]=0.463/0.583/0.647  ||e_hidden||=0.5026 ||e_output||=0.3718  (0.9s)
+step   750/12000  acc=0.330  mean|h|=0.505  act[min/med/max]=0.464/0.568/0.630  ||e_hidden||=0.4629 ||e_output||=0.3123  (1.4s)
+step  1000/12000  acc=0.343  mean|h|=0.490  act[min/med/max]=0.464/0.551/0.623  ||e_hidden||=0.4315 ||e_output||=0.2691  (1.8s)
+step  1250/12000  acc=0.347  mean|h|=0.478  act[min/med/max]=0.463/0.537/0.613  ||e_hidden||=0.4059 ||e_output||=0.2374  (2.3s)
+step  1500/12000  acc=0.363  mean|h|=0.469  act[min/med/max]=0.462/0.530/0.605  ||e_hidden||=0.3841 ||e_output||=0.2126  (2.7s)
+step  1750/12000  acc=0.375  mean|h|=0.462  act[min/med/max]=0.459/0.521/0.597  ||e_hidden||=0.3667 ||e_output||=0.1936  (3.2s)
+step  2000/12000  acc=0.386  mean|h|=0.456  act[min/med/max]=0.459/0.520/0.597  ||e_hidden||=0.3517 ||e_output||=0.1783  (3.7s)
+step  2250/12000  acc=0.389  mean|h|=0.452  act[min/med/max]=0.457/0.513/0.593  ||e_hidden||=0.3377 ||e_output||=0.1689  (4.2s)
+step  2500/12000  acc=0.399  mean|h|=0.446  act[min/med/max]=0.447/0.506/0.586  ||e_hidden||=0.2971 ||e_output||=0.2451  (4.7s)
+step  2750/12000  acc=0.402  mean|h|=0.441  act[min/med/max]=0.445/0.485/0.577  ||e_hidden||=0.2537 ||e_output||=0.4231  (5.2s)
+step  3000/12000  acc=0.415  mean|h|=0.439  act[min/med/max]=0.441/0.482/0.574  ||e_hidden||=0.2438 ||e_output||=0.4304  (5.7s)
+step  3250/12000  acc=0.421  mean|h|=0.435  act[min/med/max]=0.440/0.478/0.585  ||e_hidden||=0.2181 ||e_output||=0.4609  (6.2s)
+step  3500/12000  acc=0.430  mean|h|=0.428  act[min/med/max]=0.416/0.464/0.589  ||e_hidden||=0.1664 ||e_output||=0.5786  (6.7s)
+step  3750/12000  acc=0.432  mean|h|=0.421  act[min/med/max]=0.318/0.456/0.489  ||e_hidden||=0.0788 ||e_output||=0.6876  (7.1s)
+step  4000/12000  acc=0.438  mean|h|=0.419  act[min/med/max]=0.275/0.455/0.489  ||e_hidden||=0.0611 ||e_output||=0.7274  (7.5s)
+step  4250/12000  acc=0.433  mean|h|=0.418  act[min/med/max]=0.270/0.455/0.489  ||e_hidden||=0.0569 ||e_output||=0.7313  (8.0s)
+step  4500/12000  acc=0.433  mean|h|=0.417  act[min/med/max]=0.264/0.455/0.489  ||e_hidden||=0.0520 ||e_output||=0.7390  (8.4s)
+step  4750/12000  acc=0.432  mean|h|=0.417  act[min/med/max]=0.258/0.455/0.489  ||e_hidden||=0.0506 ||e_output||=0.7380  (8.9s)
+step  5000/12000  acc=0.430  mean|h|=0.416  act[min/med/max]=0.252/0.455/0.489  ||e_hidden||=0.0473 ||e_output||=0.7442  (9.4s)
+step  5250/12000  acc=0.433  mean|h|=0.416  act[min/med/max]=0.249/0.455/0.489  ||e_hidden||=0.0453 ||e_output||=0.7429  (9.9s)
+step  5500/12000  acc=0.438  mean|h|=0.416  act[min/med/max]=0.246/0.455/0.489  ||e_hidden||=0.0427 ||e_output||=0.7461  (10.4s)
+step  5750/12000  acc=0.435  mean|h|=0.415  act[min/med/max]=0.241/0.456/0.489  ||e_hidden||=0.0409 ||e_output||=0.7498  (10.9s)
+step  6000/12000  acc=0.439  mean|h|=0.415  act[min/med/max]=0.240/0.455/0.489  ||e_hidden||=0.0384 ||e_output||=0.7537  (11.4s)
+step  6250/12000  acc=0.446  mean|h|=0.415  act[min/med/max]=0.238/0.455/0.489  ||e_hidden||=0.0361 ||e_output||=0.7580  (11.9s)
+step  6500/12000  acc=0.440  mean|h|=0.415  act[min/med/max]=0.235/0.455/0.488  ||e_hidden||=0.0364 ||e_output||=0.7546  (12.3s)
+step  6750/12000  acc=0.444  mean|h|=0.414  act[min/med/max]=0.232/0.455/0.488  ||e_hidden||=0.0327 ||e_output||=0.7622  (12.8s)
+step  7000/12000  acc=0.449  mean|h|=0.414  act[min/med/max]=0.229/0.455/0.488  ||e_hidden||=0.0314 ||e_output||=0.7646  (13.2s)
+step  7250/12000  acc=0.442  mean|h|=0.414  act[min/med/max]=0.227/0.455/0.488  ||e_hidden||=0.0300 ||e_output||=0.7684  (13.7s)
+step  7500/12000  acc=0.441  mean|h|=0.414  act[min/med/max]=0.224/0.455/0.488  ||e_hidden||=0.0313 ||e_output||=0.7612  (14.1s)
+step  7750/12000  acc=0.447  mean|h|=0.413  act[min/med/max]=0.221/0.455/0.489  ||e_hidden||=0.0290 ||e_output||=0.7655  (14.5s)
+step  8000/12000  acc=0.444  mean|h|=0.413  act[min/med/max]=0.218/0.455/0.489  ||e_hidden||=0.0278 ||e_output||=0.7687  (15.0s)
+step  8250/12000  acc=0.451  mean|h|=0.413  act[min/med/max]=0.215/0.456/0.489  ||e_hidden||=0.0274 ||e_output||=0.7682  (15.4s)
+step  8500/12000  acc=0.449  mean|h|=0.413  act[min/med/max]=0.214/0.456/0.489  ||e_hidden||=0.0268 ||e_output||=0.7670  (15.9s)
+step  8750/12000  acc=0.450  mean|h|=0.413  act[min/med/max]=0.210/0.457/0.489  ||e_hidden||=0.0262 ||e_output||=0.7691  (16.3s)
+step  9000/12000  acc=0.450  mean|h|=0.412  act[min/med/max]=0.205/0.457/0.489  ||e_hidden||=0.0238 ||e_output||=0.7737  (16.8s)
+step  9250/12000  acc=0.452  mean|h|=0.412  act[min/med/max]=0.203/0.456/0.489  ||e_hidden||=0.0230 ||e_output||=0.7772  (17.2s)
+step  9500/12000  acc=0.455  mean|h|=0.412  act[min/med/max]=0.202/0.456/0.489  ||e_hidden||=0.0242 ||e_output||=0.7699  (17.6s)
+step  9750/12000  acc=0.451  mean|h|=0.412  act[min/med/max]=0.197/0.455/0.489  ||e_hidden||=0.0228 ||e_output||=0.7741  (18.1s)
+step 10000/12000  acc=0.456  mean|h|=0.412  act[min/med/max]=0.196/0.455/0.489  ||e_hidden||=0.0230 ||e_output||=0.7722  (18.5s)
+step 10250/12000  acc=0.454  mean|h|=0.412  act[min/med/max]=0.192/0.455/0.489  ||e_hidden||=0.0204 ||e_output||=0.7808  (18.9s)
+step 10500/12000  acc=0.451  mean|h|=0.412  act[min/med/max]=0.191/0.455/0.489  ||e_hidden||=0.0216 ||e_output||=0.7741  (19.4s)
+step 10750/12000  acc=0.449  mean|h|=0.412  act[min/med/max]=0.185/0.455/0.489  ||e_hidden||=0.0220 ||e_output||=0.7750  (19.8s)
+step 11000/12000  acc=0.453  mean|h|=0.412  act[min/med/max]=0.183/0.454/0.489  ||e_hidden||=0.0211 ||e_output||=0.7745  (20.3s)
+step 11250/12000  acc=0.449  mean|h|=0.412  act[min/med/max]=0.180/0.454/0.489  ||e_hidden||=0.0189 ||e_output||=0.7808  (20.7s)
+step 11500/12000  acc=0.458  mean|h|=0.411  act[min/med/max]=0.175/0.454/0.489  ||e_hidden||=0.0187 ||e_output||=0.7817  (21.1s)
+step 11750/12000  acc=0.458  mean|h|=0.412  act[min/med/max]=0.172/0.454/0.489  ||e_hidden||=0.0195 ||e_output||=0.7794  (21.6s)
+step 12000/12000  acc=0.456  mean|h|=0.411  act[min/med/max]=0.172/0.454/0.488  ||e_hidden||=0.0185 ||e_output||=0.7803  (22.0s)
+training finished in 22.0s
+final: train_acc=0.4541 test_acc=0.4402 train_loss=1.2994 test_loss=1.3055
+act_rate test min/med/max=0.1566/0.4482/0.4944  mean||h||=3.3951
+dup_load median=0.5165  gate: train=False test=False act=True norm=True -> FAIL
+
+attempt 1: gates passed=False  dup_load medians=0.5165  dup_ok=True
+
+STOP: convergence gate failed. Signals are NOT computed.
+  seed 0: train_acc=0.4541 test_acc=0.4402 act_min=0.1566 act_max=0.4944 mean||h||=3.3951
+See trajectory_*.csv/png for the collapse curves. Adjust --inf-lr, --T, or --k.

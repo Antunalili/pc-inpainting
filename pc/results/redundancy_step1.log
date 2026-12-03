@@ -1,0 +1,25 @@
+=== redundancy step 1 ===
+seeds: model=SEED=0, sample=SAMPLE_SEED=2026, random_control=RANDOM_SEED=2027
+settling: T=12, INF_LR=0.1 (pc_gen defaults)
+rebuilt net: 600 steps in 7.3s  train_mse=0.0060  test_mse=0.0059
+expected from pc_gen.log: train_mse=0.0060  test_mse=0.0059
+collected acts: A=(2000, 256) in 0.3s
+N=2000  K=256  (null R2 for random data is ~(K-1)/(N-1)=0.1276)
+OLS R2 done in 7.3s
+
+--- real network ---
+R2 median=0.9841  q25=0.9669  q75=0.9878
+R2 > 0.9: 85.94%
+R2 < 0.5: 0.00%
+NaN units: 0
+
+--- Gaussian random control (same N,K,pipeline) ---
+R2 median=0.1266  q25=0.1208  q75=0.1335
+R2 > 0.9: 0.00%
+R2 < 0.5: 100.00%
+
+control ok: random R2 median <= 0.3 (note the finite-N null above).
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\acts.npy
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\corr_layer0.npy
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\unit_stats.csv
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\pc_ae.pt
