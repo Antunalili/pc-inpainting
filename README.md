@@ -1,7 +1,8 @@
 ﻿# forget project: 主动遗忘 / 预测编码实验
 
 在 MNIST 与合成任务上检验**预测编码（Predictive Coding, PC）**能否在推断与学习上替代
-反向传播（BP）。项目包含三条实验线：遮挡补全、表征迁移 / 窄瓶颈坍缩、逐单元删除信号。
+反向传播（BP）。主项目包含三条实验线：遮挡补全、表征迁移 / 窄瓶颈坍缩、逐单元删除信号；
+另有一个独立的**结构生长网络（SMGrNN）**复现子项目，见 `smgrnn-repro/`。
 
 > 详细报告见 `pc/PC_EXPERIMENTS.md`；所有数字都可在 `pc/results/` 的日志与 CSV 中核对。
 
@@ -46,6 +47,7 @@ forget project/
 │   ├── reg_pc_lr_probe.py       探索性：PC 学习率小实验
 │   ├── _probe*.py               开发期临时探针（已被 .gitignore 忽略）
 │   └── results/                 全部日志、CSV、图片
+├── smgrnn-repro/               SMGrNN 复现：代码、结果、结论（见其 README）
 └── archive/                   已废弃设计，仅存档
 ```
 
@@ -174,7 +176,8 @@ git remote add origin https://github.com/<your-name>/<your-repo>.git
 git push -u origin main
 ```
 
-仓库已初始化但尚未提交；大文件与临时探针已被忽略，首次提交约 100 余个文本/小图片文件。
+仓库已有提交；大文件与临时探针已被忽略。`smgrnn-repro/` 为独立子项目，自带
+约 2.5 MB 的日志与专家权重，可单独复现。
 
 ## License
 
