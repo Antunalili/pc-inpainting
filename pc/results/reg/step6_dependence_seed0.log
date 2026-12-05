@@ -1,0 +1,52 @@
+=== step 6: downstream dependence vs deletion cost ===
+seed_idx=0  R.SEED=2026  sigma=0.20  K=20  T=200  ilr=0.02  n_sig=4000
+Bayes test R^2 ceiling = 0.9575
+PC+Adam train R^2=0.9125  test R^2=0.9150  (34.4s)
+deletion base test R^2=0.9150  dR2 min/med/max = 0.0023 / 0.0749 / 0.3980
+
+mean_activity(h): mean=0.3222 median=0.2705 max=0.8897 min=0.0120
+  units < 1e-3: 0/20   units < 1% of max: 0/20   mean zero-activation rate=0.000
+  mean|y|=0.7047  mean|z2|=0.7039  (both are global scalars: the output is the only downstream unit)
+  dep = mean|y| * cost exactly: max residual=0.000e+00  same ranking=True
+  flux cross-check vs mean(|h|)*|w_out|: max abs err=0.00e+00
+
+| unit | dep | flux | contrib | cost | dR2 |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0.096183 | 0.088644 | 0.000022 | 0.136493 | 0.021864 |
+| 1 | 0.052131 | 0.038404 | 0.000012 | 0.073980 | 0.004970 |
+| 2 | 0.521311 | 0.351045 | 0.000118 | 0.739796 | 0.398010 |
+| 3 | 0.899847 | 0.343200 | 0.000203 | 1.276979 | 0.330846 |
+| 4 | 0.439737 | 0.199695 | 0.000099 | 0.624033 | 0.101439 |
+| 5 | 3.203099 | 0.100881 | 0.000722 | 4.545540 | 0.002296 |
+| 6 | 0.823587 | 0.211004 | 0.000186 | 1.168758 | 0.170440 |
+| 7 | 1.587142 | 0.040303 | 0.000358 | 2.252324 | 0.002706 |
+| 8 | 0.080635 | 0.040037 | 0.000018 | 0.114430 | 0.003783 |
+| 9 | 0.303087 | 0.214364 | 0.000068 | 0.430112 | 0.135075 |
+| 10 | 0.836730 | 0.014257 | 0.000189 | 1.187410 | 0.002440 |
+| 11 | 1.051702 | 0.160234 | 0.000237 | 1.492477 | 0.101019 |
+| 12 | 1.892120 | 0.339206 | 0.000427 | 2.685121 | 0.289713 |
+| 13 | 0.819065 | 0.048671 | 0.000185 | 1.162341 | 0.040010 |
+| 14 | 0.104592 | 0.028184 | 0.000024 | 0.148427 | 0.003558 |
+| 15 | 0.080030 | 0.079544 | 0.000018 | 0.113571 | 0.014319 |
+| 16 | 0.271139 | 0.342327 | 0.000061 | 0.384775 | 0.342467 |
+| 17 | 0.378609 | 0.146290 | 0.000085 | 0.537287 | 0.095753 |
+| 18 | 0.236777 | 0.260376 | 0.000053 | 0.336012 | 0.236987 |
+| 19 | 1.196436 | 0.049226 | 0.000270 | 1.697871 | 0.053954 |
+
+Spearman vs dR2:
+  rho(dep      , dR2) = +0.0481
+  rho(flux     , dR2) = +0.9068
+  rho(contrib  , dR2) = +0.0481
+  rho(cost     , dR2) = +0.0481
+  rho(shuffled , dR2) = +0.0020
+  shuffled = mean +0.0020 +- 0.2302 over 1000 permutations
+
+Spearman matrix (shuffled has no fixed vector -> shown as nan):
+                   dep      flux   contrib      cost  shuffled
+dep              1.000     0.211     1.000     1.000       nan
+flux             0.211     1.000     0.211     0.211       nan
+contrib          1.000     0.211     1.000     1.000       nan
+cost             1.000     0.211     1.000     1.000       nan
+shuffled           nan       nan       nan       nan       nan
+
+total 34.9s  -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\step6_units.csv
