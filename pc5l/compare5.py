@@ -11,16 +11,22 @@ OUT = HERE / 'results'
 # 0.8696 was that run's *best* point (step 6700), recorded one eval before it
 # crashed at step 7100; the honest yardstick is its tail median.
 REF_2L_JSON = HERE.parent / 'pc2l' / 'results' / 'two_layer_T400_s0.json'
-REF_2L_FALLBACK = 0.8532
+# Last-20 median of the two-layer run with the step-7100 crash point removed.
+# The JSON keeps the same median *with* the crash point included (0.8544); the
+# per-step history is not persisted, so the crash-free value is a constant
+# taken from results/two_layer_T400_s0_report.txt.
+REF_2L_EXCL_CRASH = 0.8532
 
 
 def ref_two_layer():
+    note = 'two-layer baseline, last-20 median excl. crash point'
     try:
         with open(REF_2L_JSON, encoding='utf-8') as fh:
             r = json.load(fh)
-        return r['test_r2_med'], 'two-layer baseline, tail median'
+        note += ' (json %.4f incl. crash)' % r['test_r2_med']
     except (OSError, KeyError, ValueError):
-        return REF_2L_FALLBACK, 'two-layer baseline, tail median (fallback)'
+        note += ' (json unavailable)'
+    return REF_2L_EXCL_CRASH, note
 
 
 REF_2L, REF_2L_NOTE = ref_two_layer()
