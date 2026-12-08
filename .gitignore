@@ -23,3 +23,6 @@ pc/results/pc_result.txt
 pc/_*.py
 pc/_*.txt
 pc/results/**/_probe*.log
+
+# Dev-time summary dumps from the step7/step8 probes (regenerable, not results)
+pc/results/reg/_*.txt
