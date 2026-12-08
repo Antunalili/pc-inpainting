@@ -1,0 +1,26 @@
+=== spectral cap 2.0 every 100 steps, per layer ===
+baseline config: 20->16->16->1  T=400  lr=0.003  seed=0  steps=8000
+step 1000  train +0.6536  test +0.6591  E 2.235e-02  sigma 2.02/2.84/2.16  |w| 0.76/0.98/0.78  40s
+step 2000  train +0.7014  test +0.7033  E 1.509e-02  sigma 2.01/2.67/2.20  |w| 0.84/1.02/0.97  79s
+step 3000  train +0.7368  test +0.7351  E 1.279e-02  sigma 2.05/2.70/2.22  |w| 0.85/0.75/0.90  119s
+step 4000  train +0.6843  test +0.6847  E 1.565e-02  sigma 2.04/2.82/2.24  |w| 0.82/0.62/0.80  161s
+step 5000  train +0.6909  test +0.6934  E 1.527e-02  sigma 2.05/2.85/2.26  |w| 0.80/0.63/0.68  201s
+step 6000  train +0.7359  test +0.7379  E 1.448e-02  sigma 2.03/2.87/2.25  |w| 0.78/0.59/0.70  241s
+step 7000  train +0.7050  test +0.7071  E 1.449e-02  sigma 2.03/2.96/2.28  |w| 0.76/0.49/0.65  280s
+step 8000  train +0.7307  test +0.7357  E 1.266e-02  sigma 2.03/2.99/2.25  |w| 0.75/0.43/0.61  321s
+
+--- six numbers (spectral_s0) ---
+1) test  R^2, median of tail 20 evals = 0.7266  (final 0.7357, best 0.7593 @ 500)
+   train R^2, same window               = 0.7219
+2) e1:e2:e3 at the last eval           = 0.664 : 0.269 : 0.067
+   raw e1/e2/e3                        = 8.4072e-03 / 3.4023e-03 / 8.5058e-04
+3) sigma_max per layer (after last clip)= 2.000 / 2.000 / 2.000  product 8.00
+   sigma_max measured just before clip   = 2.031 / 2.990 / 2.245  product 13.64
+   sigma_max before clip, peak           = 2.345 / 3.182 / 2.291
+   layers actually clipped               = 80 / 80 / 79 times
+4) crash                                = no (ran all 8000 steps)
+5) max|w| per layer, last / peak        = 0.745 / 0.429 / 0.612  |  0.857 / 1.120 / 0.970
+6) wall time                            = 320.8 s  (8000 steps)
+
+convergence M1(6001-7000) 0.7375 -> M2(7001-8000) 0.7028  diff -0.0348  NOT converged
+finish marker: DONE

@@ -1,0 +1,59 @@
+Cycle 2 / step 11b -- settling trace on the fixed step-7000 network
+
+No weights change (inference only).
+batch   validation[0:128], y clamped, fixed for all four runs
+update  exactly the training update, 2*ILR with ILR = 0.02
+trace   after each update t: energy, e1, e2, e3 = per-sample mean squared
+        residuals of the three PC error terms; energy = e1 + e2 + e3
+files   settle_T100.csv / settle_T400.csv / settle_T1000.csv / settle_T2000.csv
+        (every step, t = 0..T, 101 / 401 / 1001 / 2001 rows)
+
+checkpoint  two_layer_T400_s0_step7000.pt
+  the crashed run kept no weights, so the 7000 updates were replayed
+  deterministically (same seeds, same batch stream, lr 3e-3, T=400).
+  replay vs saved CSV, worst |diff| over all 70 eval points:
+    train_r2 5.0e-11   test_r2 4.9e-11   energy 4.0e-12   -> VERIFIED
+
+layer gains (sigma_max)  W1 2.409   W2 8.393   W3 4.613
+  product W1*W2*W3 = 93.3
+forward R^2 on this batch           0.8454
+settled readout R^2 at T=2000       0.9999995
+
+sampled trajectory (identical prefix for all four runs, max |diff| = 0)
+     t        energy            e1            e2            e3    e1 share
+     0    1.7443e-01    0.0000e+00    0.0000e+00    1.7443e-01    0.0000
+     1    9.8093e-03    0.0000e+00    5.9379e-03    3.8714e-03    0.0000
+     2    5.6071e-03    2.3641e-04    4.8191e-03    5.5163e-04    0.0422
+     5    4.7373e-03    4.4962e-05    4.6759e-03    1.6461e-05    0.0095
+    10    3.8798e-03    2.7210e-04    3.4787e-03    1.2902e-04    0.0701
+    25    2.3567e-03    1.4674e-04    2.2020e-03    7.9201e-06    0.0623
+    50    1.2633e-03    3.4915e-04    8.8112e-04    3.3073e-05    0.2764
+   100    6.1241e-04    3.4986e-04    2.5260e-04    9.9500e-06    0.5713
+   200    3.6575e-04    3.2699e-04    3.6465e-05    2.3033e-06    0.8940
+   400    3.2084e-04    3.0973e-04    1.0346e-05    7.7093e-07    0.9654
+   600    3.1885e-04    3.0632e-04    1.1910e-05    6.2159e-07    0.9607
+   800    3.1838e-04    3.0544e-04    1.2339e-05    5.9689e-07    0.9594
+  1000    3.1809e-04    3.0511e-04    1.2390e-05    5.9169e-07    0.9592
+  1500    3.1774e-04    3.0481e-04    1.2343e-05    5.8898e-07    0.9593
+  2000    3.1758e-04    3.0465e-04    1.2343e-05    5.8494e-07    0.9593
+
+horizon summary
+    T      E(final)       min E          @t   dE(last 50)   E vs T=2000
+  100    6.1241e-04   6.1241e-04       100     -6.25e-04        +92.8%
+  400    3.2084e-04   3.2084e-04       400     -2.07e-06         +1.03%
+ 1000    3.1809e-04   3.1809e-04      1000     -6.00e-08         +0.16%
+ 2000    3.1758e-04   3.1758e-04      2000     -2.29e-08          0
+
+1) settling converges and does not oscillate: energy is strictly decreasing
+   at every step up to T=1000 (zero rises); from 1000 to 2000 it moves
+   5.2e-07 in total, i.e. flat at float precision.
+2) T=400 is already at the floor: 1.03% above the T=2000 energy
+   (0.5% in residual amplitude), e3 = 7.7e-07. The crash at step 7100 is
+   therefore not a settling failure; a larger T has nothing left to buy.
+3) the fixed point is e1-dominated: e1 holds 96% of the energy, e2 3.9%,
+   e3 2e-04 %. This is the PC stationarity condition e1 = (e2*m2) W2, with
+   sigma_max(W2) = 8.4, not a numerical residual.
+4) training and evaluation disagree by construction at this gain:
+   settled readout R^2 = 0.9999995 vs feedforward R^2 = 0.8454 on the same
+   batch, with sigma_max product 93.3. A 0.0175 RMS offset in h1 (the e1
+   term) becomes O(1) in the output after W2 and W3.

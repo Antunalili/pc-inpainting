@@ -1,0 +1,65 @@
+{
+  "tag": "spectral_s0",
+  "seed": 0,
+  "steps_run": 8000,
+  "steps_requested": 8000,
+  "T": 400,
+  "lr": 0.003,
+  "cap": 2.0,
+  "clip_every": 100,
+  "stop_reason": "steps",
+  "crash": "",
+  "elapsed_s": 320.8237383365631,
+  "bayes": 0.957261924539238,
+  "n_params": 625,
+  "test_r2_tail_med": 0.7266208103447541,
+  "train_r2_tail_med": 0.7219339904785156,
+  "test_r2_tail_n": 20,
+  "test_r2_final": 0.7357061148554676,
+  "train_r2_final": 0.7307052612304688,
+  "best_test_r2": 0.7593157234063423,
+  "best_test_step": 500,
+  "shares_final": {
+    "e1": 0.6640722593038091,
+    "e2": 0.26874135760514933,
+    "e3": 0.0671863830910416
+  },
+  "sigma_final": {
+    "W1": 2.0,
+    "W2": 2.0,
+    "W3": 2.0
+  },
+  "sigma_final_preclip": {
+    "W1": 2.0307750701904297,
+    "W2": 2.990440607070923,
+    "W3": 2.2453367710113525
+  },
+  "sigma_product": 8.0,
+  "sigma_product_preclip": 13.635733145506903,
+  "sigma_note": "sigma_final = spectral norm after the last clip; sigma_final_preclip = measured just before it",
+  "maxabs_final": {
+    "W1": 0.7453132271766663,
+    "W2": 0.42900726199150085,
+    "W3": 0.6117145419120789
+  },
+  "maxabs_peak": {
+    "W1": 0.8574490547180176,
+    "W2": 1.1200830936431885,
+    "W3": 0.9697604179382324
+  },
+  "sigma_peak_preclip": {
+    "W1": 2.344658374786377,
+    "W2": 3.1818578243255615,
+    "W3": 2.2907371520996094
+  },
+  "clips": {
+    "W1": 80,
+    "W2": 80,
+    "W3": 79
+  },
+  "clip_checks": 80,
+  "M1": 0.7375246826616475,
+  "M2": 0.7027584873526681,
+  "M2_minus_M1": -0.0347661953089794,
+  "converged": false
+}
