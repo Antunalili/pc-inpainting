@@ -1,0 +1,13 @@
+=== step8 pilot seed=0 steps=1000 sigma=0.20 ===
+step  200  train 0.42890  val 0.42925  valR2 +0.5621  testR2 +0.5865  K  5  
+step  400  train 0.25623  val 0.25136  valR2 +0.7436  testR2 +0.7469  K  5  
+step  600  train 0.22237  val 0.21885  valR2 +0.7768  testR2 +0.7814  K  5  
+step  800  train 0.20240  val 0.20003  valR2 +0.7960  testR2 +0.8027  K  5  
+  >> grow keep  K=6  L0=0.20196  A=0.18935  B=0.20982  delta=+0.02048  w_out=-0.094
+step 1050  train 0.18883  val 0.18935  valR2 +0.8068  testR2 +0.8126  K  6  grow keep
+Bayes test R^2 = 0.9573
+RESULT {"mode": "pilot", "seed": 0, "steps_run": 1050, "stop_reason": "steps", "fixed_k": null, "final_k": 6, "final_val_r2": 0.8068486138518557, "final_test_r2": 0.8125514207309243, "bayes": 0.957261924539238, "elapsed_s": 12.343769311904907, "n_grow": 1, "n_grow_kept": 1, "tag": "pilot_s0"}
+
+PILOT CHECK growth triggered >= 1: True (n_grow=1)
+  step 1050  K=6  L0=0.20196  A=0.18935  B=0.20982  delta=+0.02048  kept=True  w_out=-0.094
+  wall time: 12.3 s

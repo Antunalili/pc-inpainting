@@ -1,0 +1,38 @@
+{
+  "mode": "adaptive",
+  "seed": 0,
+  "steps_run": 1905,
+  "stop_reason": "stalled 1000 steps",
+  "fixed_k": null,
+  "final_k": 1,
+  "final_k_active": 1,
+  "final_val_r2": -0.01126060526516004,
+  "final_test_r2": -0.009409336265636004,
+  "bayes": 0.957261924539238,
+  "elapsed_s": 15.25283670425415,
+  "n_grow": 2,
+  "n_grow_kept": 1,
+  "n_sleep": 0,
+  "n_revive": 0,
+  "actions": [
+    {
+      "kind": "grow",
+      "step": 505,
+      "k_total": 1,
+      "band_before": 0.0019034147262573242,
+      "a_after": 0.009246468544006348,
+      "delta": 0.0073430538177490234,
+      "kept": true
+    },
+    {
+      "kind": "grow",
+      "step": 905,
+      "k_total": 1,
+      "band_before": -0.005680680274963379,
+      "a_after": -0.5331335067749023,
+      "delta": -0.527452826499939,
+      "kept": false
+    }
+  ],
+  "tag": "adaptive_s0"
+}

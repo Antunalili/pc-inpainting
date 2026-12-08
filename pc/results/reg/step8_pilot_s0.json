@@ -1,0 +1,29 @@
+{
+  "mode": "pilot",
+  "seed": 0,
+  "steps_run": 1050,
+  "stop_reason": "steps",
+  "fixed_k": null,
+  "final_k": 6,
+  "final_val_r2": 0.8068486138518557,
+  "final_test_r2": 0.8125514207309243,
+  "bayes": 0.957261924539238,
+  "elapsed_s": 12.343769311904907,
+  "n_grow": 1,
+  "n_grow_kept": 1,
+  "actions": [
+    {
+      "kind": "grow",
+      "step": 1050,
+      "k": 6,
+      "loss_a": 0.18934501707553864,
+      "loss_b": 0.20982438325881958,
+      "delta": 0.020479366183280945,
+      "kept": true,
+      "w_out": -0.09393358425468518,
+      "expl": 17.170155068074997,
+      "loss_after_grow": 0.2019566297531128
+    }
+  ],
+  "tag": "pilot_s0"
+}

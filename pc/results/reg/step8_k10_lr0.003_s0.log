@@ -1,0 +1,43 @@
+=== step8 control seed=0 steps=8000 sigma=0.20 ===
+step  200  train 0.58808  val 0.58860  valR2 +0.3996  testR2 +0.4163  K 10  
+step  400  train 0.31386  val 0.32477  valR2 +0.6687  testR2 +0.6853  K 10  
+step  600  train 0.25979  val 0.27038  valR2 +0.7242  testR2 +0.7413  K 10  
+step  800  train 0.21395  val 0.21887  valR2 +0.7767  testR2 +0.7898  K 10  
+step 1000  train 0.20105  val 0.20366  valR2 +0.7922  testR2 +0.8035  K 10  
+step 1200  train 0.18758  val 0.18957  valR2 +0.8066  testR2 +0.8152  K 10  
+step 1400  train 0.17397  val 0.17923  valR2 +0.8172  testR2 +0.8281  K 10  
+step 1600  train 0.15461  val 0.15798  valR2 +0.8388  testR2 +0.8484  K 10  
+step 1800  train 0.14461  val 0.14918  valR2 +0.8478  testR2 +0.8551  K 10  
+step 2000  train 0.13851  val 0.14241  valR2 +0.8547  testR2 +0.8619  K 10  
+step 2200  train 0.13490  val 0.13931  valR2 +0.8579  testR2 +0.8662  K 10  
+step 2400  train 0.13442  val 0.14104  valR2 +0.8561  testR2 +0.8643  K 10  
+step 2600  train 0.13496  val 0.13843  valR2 +0.8588  testR2 +0.8637  K 10  
+step 2800  train 0.13143  val 0.13737  valR2 +0.8599  testR2 +0.8679  K 10  
+step 3000  train 0.13206  val 0.13881  valR2 +0.8584  testR2 +0.8683  K 10  
+step 3200  train 0.13189  val 0.13991  valR2 +0.8573  testR2 +0.8684  K 10  
+step 3400  train 0.12924  val 0.13538  valR2 +0.8619  testR2 +0.8710  K 10  
+step 3600  train 0.13351  val 0.14125  valR2 +0.8559  testR2 +0.8657  K 10  
+step 3800  train 0.13166  val 0.13847  valR2 +0.8587  testR2 +0.8684  K 10  
+step 4000  train 0.13339  val 0.14090  valR2 +0.8563  testR2 +0.8658  K 10  
+step 4200  train 0.12959  val 0.13532  valR2 +0.8620  testR2 +0.8703  K 10  
+step 4400  train 0.12877  val 0.13509  valR2 +0.8622  testR2 +0.8707  K 10  
+step 4600  train 0.13113  val 0.13694  valR2 +0.8603  testR2 +0.8700  K 10  
+step 4800  train 0.12628  val 0.13279  valR2 +0.8645  testR2 +0.8733  K 10  
+step 5000  train 0.13271  val 0.13763  valR2 +0.8596  testR2 +0.8670  K 10  
+step 5200  train 0.12790  val 0.13727  valR2 +0.8600  testR2 +0.8717  K 10  
+step 5400  train 0.13472  val 0.13987  valR2 +0.8573  testR2 +0.8674  K 10  
+step 5600  train 0.12614  val 0.13400  valR2 +0.8633  testR2 +0.8738  K 10  
+step 5800  train 0.13115  val 0.14151  valR2 +0.8556  testR2 +0.8699  K 10  
+step 6000  train 0.12976  val 0.13351  valR2 +0.8638  testR2 +0.8718  K 10  
+step 6200  train 0.12328  val 0.13035  valR2 +0.8670  testR2 +0.8786  K 10  
+step 6400  train 0.12466  val 0.13047  valR2 +0.8669  testR2 +0.8757  K 10  
+step 6600  train 0.12980  val 0.13602  valR2 +0.8612  testR2 +0.8722  K 10  
+step 6800  train 0.13033  val 0.13411  valR2 +0.8632  testR2 +0.8717  K 10  
+step 7000  train 0.12706  val 0.13217  valR2 +0.8652  testR2 +0.8746  K 10  
+step 7200  train 0.12984  val 0.13580  valR2 +0.8615  testR2 +0.8746  K 10  
+step 7400  train 0.12393  val 0.13241  valR2 +0.8649  testR2 +0.8772  K 10  
+step 7600  train 0.12824  val 0.13387  valR2 +0.8634  testR2 +0.8746  K 10  
+step 7800  train 0.12981  val 0.13349  valR2 +0.8638  testR2 +0.8704  K 10  
+step 8000  train 0.12582  val 0.13086  valR2 +0.8665  testR2 +0.8750  K 10  
+Bayes test R^2 = 0.9573
+RESULT {"mode": "control", "seed": 0, "steps_run": 8000, "stop_reason": "steps", "fixed_k": 10, "final_k": 10, "final_val_r2": 0.8665130639034897, "final_test_r2": 0.8749911386460705, "bayes": 0.957261924539238, "elapsed_s": 84.915274143219, "n_grow": 0, "n_grow_kept": 0, "tag": "k10_lr0.003_s0"}

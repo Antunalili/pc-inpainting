@@ -1,0 +1,16 @@
+{
+  "mode": "control",
+  "seed": 0,
+  "steps_run": 8000,
+  "stop_reason": "steps",
+  "fixed_k": 5,
+  "final_k": 5,
+  "final_val_r2": 0.8011354247516643,
+  "final_test_r2": 0.8053215984366108,
+  "bayes": 0.957261924539238,
+  "elapsed_s": 81.95828437805176,
+  "n_grow": 0,
+  "n_grow_kept": 0,
+  "actions": [],
+  "tag": "k5_s0"
+}

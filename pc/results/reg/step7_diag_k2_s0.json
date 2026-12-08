@@ -1,0 +1,19 @@
+{
+  "mode": "control",
+  "seed": 0,
+  "steps_run": 3000,
+  "stop_reason": "steps",
+  "fixed_k": 2,
+  "final_k": 2,
+  "final_k_active": 2,
+  "final_val_r2": 0.6506793795154835,
+  "final_test_r2": 0.6675449832179225,
+  "bayes": 0.957261924539238,
+  "elapsed_s": 35.01422429084778,
+  "n_grow": 0,
+  "n_grow_kept": 0,
+  "n_sleep": 0,
+  "n_revive": 0,
+  "actions": [],
+  "tag": "diag_k2_s0"
+}

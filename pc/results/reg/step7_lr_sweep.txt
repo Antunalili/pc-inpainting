@@ -1,0 +1,68 @@
+K=1, same split/init, only Adam lr differs
+lr      steps   b1        w_out     w_in_std  h_std     act     e1      e2      valR2     testR2    dR2_del
+0.01    8000      -0.4517   +7.0003    0.0243   0.00827   0.0075  0.0031  0.7315   -0.0064   -0.0030  +0.00739
+0.005   12000     -0.3123   +7.0000    0.0160   0.00000   0.0000  0.0000  0.6947   -0.0028   -0.0023  +0.00000
+0.003   12000     -0.2084   +7.0004    0.0252   0.02459   0.0803  0.0044  0.7113   +0.0356   +0.0535  +0.07293
+0.001   24000     -0.2590   +7.0000    0.0185   0.00339   0.0047  0.0001  0.6943   -0.0051   -0.0002  +0.00211
+
+trajectories (every 1000 steps)
+lr=0.01
+  step  1000  b1  -0.0635  w_out  +3.2499  w_in_std   0.1351  h_std  0.42944  act 0.4575  valR2  +0.5730
+  step  2000  b1  -0.0084  w_out  +4.5014  w_in_std   0.0877  h_std  0.32043  act 0.4815  valR2  +0.5860
+  step  3000  b1  -0.0095  w_out  +5.5679  w_in_std   0.0737  h_std  0.26652  act 0.4798  valR2  +0.5694
+  step  4000  b1  -0.0353  w_out  +6.6233  w_in_std   0.0620  h_std  0.21592  act 0.4532  valR2  +0.5834
+  step  5000  b1  -0.1779  w_out  +7.0028  w_in_std   0.0517  h_std  0.12931  act 0.2870  valR2  +0.4426
+  step  6000  b1  -0.2851  w_out  +6.9998  w_in_std   0.0270  h_std  0.00929  act 0.0180  valR2  +0.0057
+  step  7000  b1  -0.2802  w_out  +7.0009  w_in_std   0.0342  h_std  0.02946  act 0.0638  valR2  +0.0059
+  step  8000  b1  -0.4517  w_out  +7.0003  w_in_std   0.0243  h_std  0.00827  act 0.0075  valR2  -0.0064
+lr=0.005
+  step  1000  b1  -0.1825  w_out  +2.4630  w_in_std   0.2018  h_std  0.55100  act 0.4198  valR2  +0.5696
+  step  2000  b1  -0.0493  w_out  +3.3769  w_in_std   0.1270  h_std  0.42179  act 0.4610  valR2  +0.5885
+  step  3000  b1  +0.0003  w_out  +4.1869  w_in_std   0.0995  h_std  0.35857  act 0.4883  valR2  +0.5868
+  step  4000  b1  -0.0052  w_out  +4.9910  w_in_std   0.0851  h_std  0.31200  act 0.4795  valR2  +0.5766
+  step  5000  b1  -0.0106  w_out  +5.8103  w_in_std   0.0700  h_std  0.25139  act 0.4778  valR2  +0.5910
+  step  6000  b1  -0.0015  w_out  +6.6797  w_in_std   0.0630  h_std  0.23102  act 0.4835  valR2  +0.5782
+  step  7000  b1  -0.0197  w_out  +6.9904  w_in_std   0.0571  h_std  0.19965  act 0.4645  valR2  +0.5653
+  step  8000  b1  -0.1521  w_out  +7.0009  w_in_std   0.0409  h_std  0.09826  act 0.2825  valR2  -0.4628
+  step  9000  b1  -0.3003  w_out  +6.9999  w_in_std   0.0231  h_std  0.00781  act 0.0132  valR2  -0.0151
+  step 10000  b1  -0.3025  w_out  +7.0005  w_in_std   0.0212  h_std  0.00480  act 0.0057  valR2  -0.0112
+  step 11000  b1  -0.3064  w_out  +6.9999  w_in_std   0.0202  h_std  0.00346  act 0.0037  valR2  -0.0052
+  step 12000  b1  -0.3123  w_out  +7.0000  w_in_std   0.0160  h_std  0.00000  act 0.0000  valR2  -0.0028
+lr=0.003
+  step  1000  b1  -0.2713  w_out  +2.0617  w_in_std   0.2504  h_std  0.65172  act 0.4065  valR2  +0.5687
+  step  2000  b1  -0.1357  w_out  +2.7352  w_in_std   0.1755  h_std  0.50726  act 0.4355  valR2  +0.5812
+  step  3000  b1  -0.0277  w_out  +3.3766  w_in_std   0.1289  h_std  0.43239  act 0.4713  valR2  +0.5884
+  step  4000  b1  -0.0002  w_out  +4.0258  w_in_std   0.1070  h_std  0.38541  act 0.4835  valR2  +0.5821
+  step  5000  b1  -0.0086  w_out  +4.6869  w_in_std   0.0876  h_std  0.31451  act 0.4800  valR2  +0.5908
+  step  6000  b1  +0.0083  w_out  +5.3856  w_in_std   0.0771  h_std  0.28522  act 0.4913  valR2  +0.5861
+  step  7000  b1  -0.0218  w_out  +6.1384  w_in_std   0.0669  h_std  0.23820  act 0.4657  valR2  +0.5887
+  step  8000  b1  +0.0042  w_out  +7.0041  w_in_std   0.0594  h_std  0.21928  act 0.4928  valR2  +0.5808
+  step  9000  b1  -0.1292  w_out  +7.0008  w_in_std   0.0347  h_std  0.08232  act 0.2670  valR2  +0.1381
+  step 10000  b1  -0.1668  w_out  +6.9996  w_in_std   0.0253  h_std  0.03873  act 0.1472  valR2  +0.0240
+  step 11000  b1  -0.1796  w_out  +6.9992  w_in_std   0.0246  h_std  0.03107  act 0.1067  valR2  +0.0281
+  step 12000  b1  -0.2084  w_out  +7.0004  w_in_std   0.0252  h_std  0.02459  act 0.0803  valR2  +0.0356
+lr=0.001
+  step  1000  b1  -0.2530  w_out  +1.5834  w_in_std   0.2566  h_std  0.58855  act 0.3987  valR2  +0.4790
+  step  2000  b1  -0.3092  w_out  +1.8868  w_in_std   0.2685  h_std  0.67959  act 0.4045  valR2  +0.5672
+  step  3000  b1  -0.2587  w_out  +2.1872  w_in_std   0.2394  h_std  0.62489  act 0.4088  valR2  +0.5710
+  step  4000  b1  -0.1739  w_out  +2.5288  w_in_std   0.2015  h_std  0.55496  act 0.4253  valR2  +0.5752
+  step  5000  b1  -0.1038  w_out  +2.8997  w_in_std   0.1647  h_std  0.48931  act 0.4470  valR2  +0.5822
+  step  6000  b1  -0.0417  w_out  +3.2986  w_in_std   0.1363  h_std  0.44204  act 0.4667  valR2  +0.5871
+  step  7000  b1  -0.0266  w_out  +3.7264  w_in_std   0.1175  h_std  0.39906  act 0.4720  valR2  +0.5918
+  step  8000  b1  -0.0010  w_out  +4.1877  w_in_std   0.1016  h_std  0.36015  act 0.4865  valR2  +0.5931
+  step  9000  b1  -0.0001  w_out  +4.6692  w_in_std   0.0900  h_std  0.32182  act 0.4860  valR2  +0.5918
+  step 10000  b1  +0.0011  w_out  +5.1787  w_in_std   0.0802  h_std  0.29022  act 0.4850  valR2  +0.5936
+  step 11000  b1  -0.0025  w_out  +5.7105  w_in_std   0.0718  h_std  0.26036  act 0.4850  valR2  +0.5934
+  step 12000  b1  -0.0014  w_out  +6.2660  w_in_std   0.0646  h_std  0.23646  act 0.4858  valR2  +0.5931
+  step 13000  b1  +0.0010  w_out  +6.8484  w_in_std   0.0591  h_std  0.21760  act 0.4863  valR2  +0.5895
+  step 14000  b1  -0.0060  w_out  +7.0004  w_in_std   0.0582  h_std  0.20965  act 0.4788  valR2  +0.5911
+  step 15000  b1  -0.0137  w_out  +7.0005  w_in_std   0.0547  h_std  0.20197  act 0.4698  valR2  +0.5621
+  step 16000  b1  -0.0821  w_out  +6.9995  w_in_std   0.0484  h_std  0.14419  act 0.3922  valR2  +0.3914
+  step 17000  b1  -0.1584  w_out  +7.0003  w_in_std   0.0386  h_std  0.08208  act 0.2375  valR2  +0.1577
+  step 18000  b1  -0.1784  w_out  +7.0001  w_in_std   0.0364  h_std  0.06752  act 0.2020  valR2  +0.1387
+  step 19000  b1  -0.2072  w_out  +7.0005  w_in_std   0.0333  h_std  0.04948  act 0.1442  valR2  +0.1155
+  step 20000  b1  -0.2393  w_out  +7.0002  w_in_std   0.0266  h_std  0.02187  act 0.0622  valR2  +0.0175
+  step 21000  b1  -0.2529  w_out  +7.0000  w_in_std   0.0215  h_std  0.00852  act 0.0168  valR2  +0.0021
+  step 22000  b1  -0.2592  w_out  +7.0000  w_in_std   0.0184  h_std  0.00305  act 0.0053  valR2  -0.0062
+  step 23000  b1  -0.2603  w_out  +7.0000  w_in_std   0.0178  h_std  0.00248  act 0.0032  valR2  -0.0056
+  step 24000  b1  -0.2590  w_out  +7.0000  w_in_std   0.0185  h_std  0.00339  act 0.0047  valR2  -0.0051

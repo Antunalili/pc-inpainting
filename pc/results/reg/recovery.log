@@ -174,3 +174,12 @@ recovery>1 means the refit beats the frozen baseline; it is inflated by delta_fu
   PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
   PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
   PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0
+
+=== robust histograms (fixed bins -0.2..+1.6) ===
+recovery>1 means the refit beats the frozen baseline; it is inflated by delta_full<0.
+  BP       seed=0  n=20  median=0.834  q25=0.617  q75=0.897  >1: 1  >1.6: 0  <0: 0
+  BP       seed=1  n=20  median=0.861  q25=0.754  q75=0.940  >1: 2  >1.6: 0  <0: 0
+  BP       seed=2  n=20  median=0.827  q25=0.694  q75=0.911  >1: 1  >1.6: 0  <0: 0
+  PC_ADAM  seed=0  n=19  median=1.011  q25=0.790  q75=1.175  >1: 10  >1.6: 4  <0: 0
+  PC_ADAM  seed=1  n=20  median=0.901  q25=0.792  q75=1.003  >1: 6  >1.6: 2  <0: 0
+  PC_ADAM  seed=2  n=20  median=0.987  q25=0.780  q75=1.149  >1: 10  >1.6: 2  <0: 0

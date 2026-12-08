@@ -1,0 +1,118 @@
+.venv/Scripts/python.exe : C:\Users\86134\Desktop\code\forget project\pc\step7_
+probe.py:13: SyntaxWarning: invalid escape sequence '\S'
+所在位置 行:1 字符: 1
++ .venv/Scripts/python.exe -u pc/step7_probe.py > pc/results/reg/step7_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\86134\...e sequence '\S' 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Run: .venv\Scripts\python.exe -u pc\step7_probe.py
+=== reproducing adaptive seed=0 steps=8000 (deterministic) ===
+step  100  train 1.03233  valR2 -0.0322  testR2 -0.0300  K 0+0  |e1| 0.0000 |e2| 0.7037  
+step  200  train 1.02234  valR2 -0.0192  testR2 -0.0210  K 0+0  |e1| 0.0000 |e2| 0.6741  
+step  300  train 1.02289  valR2 -0.0279  testR2 -0.0256  K 0+0  |e1| 0.0000 |e2| 0.7070  
+step  400  train 1.03285  valR2 -0.0388  testR2 -0.0367  K 1+0  |e1| 0.1341 |e2| 0.0258  
+step  500  train 1.01149  valR2 -0.0157  testR2 -0.0133  K 1+0  |e1| 0.1116 |e2| 0.0184  
+  >> grow keep  K=1  B=0.00190 A=0.00925 delta=+0.00734
+step  600  train 1.00759  valR2 -0.0108  testR2 -0.0086  K 1+0  |e1| 0.1009 |e2| 0.0151  
+step  700  train 1.02010  valR2 -0.0234  testR2 -0.0168  K 1+0  |e1| 0.0670 |e2| 0.2203  
+step  800  train 1.60501  valR2 -0.6157  testR2 -0.5939  K 2+0  |e1| 0.1392 |e2| 0.0204  
+step  900  train 1.52677  valR2 -0.5388  testR2 -0.5148  K 2+0  |e1| 0.1351 |e2| 0.0198  
+  >> grow undo  K=1  B=-0.00568 A=-0.53313 delta=-0.52745
+step 1000  train 1.02843  valR2 -0.0304  testR2 -0.0227  K 1+0  |e1| 0.0019 |e2| 0.6948  
+step 1100  train 1.00946  valR2 -0.0111  testR2 -0.0051  K 1+0  |e1| 0.0005 |e2| 0.6833  
+step 1200  train 1.00892  valR2 -0.0093  testR2 -0.0079  K 1+0  |e1| 0.0020 |e2| 0.6972  
+step 1300  train 1.01326  valR2 -0.0255  testR2 -0.0209  K 1+0  |e1| 0.0013 |e2| 0.7057  
+step 1400  train 1.01654  valR2 -0.0337  testR2 -0.0302  K 1+0  |e1| 0.0004 |e2| 0.7221  
+step 1500  train 1.00102  valR2 -0.0107  testR2 -0.0039  K 1+0  |e1| 0.0065 |e2| 0.6470  
+step 1600  train 1.01272  valR2 -0.0162  testR2 -0.0086  K 1+0  |e1| 0.0007 |e2| 0.7099  
+step 1700  train 1.00554  valR2 -0.0175  testR2 -0.0144  K 1+0  |e1| 0.0018 |e2| 0.7124  
+step 1800  train 1.00944  valR2 -0.0062  testR2 -0.0111  K 1+0  |e1| 0.0009 |e2| 0.6603  
+step 1900  train 1.01076  valR2 -0.0117  testR2 -0.0098  K 1+0  |e1| 0.0004 |e2| 0.6985  
+  reproduced: steps=1905 stop=stalled 1000 steps K=1 valR2=-0.011261 testR2=-0.009409
+  saved     : steps=1905 stop=stalled 1000 steps K=1 valR2=-0.011261 testR2=-0.009409
+  MATCH: True
+  actions: [{"kind": "grow", "step": 505, "k_total": 1, "band_before": 0.0019034147262573242, "a_after": 0.009246468544006348, "delta": 0.0073430538177490234, "kept": true}, {"kind": "grow", "step": 905, "k_total": 1, "band_before": -0.005680680274963379, "a_after": -0.5331335067749023, "delta": -0.527452826499939, "kept": false}]
+
+--- adaptive seed0, final net (K=1) ---
+  K=1   val R2=-0.0113   test R2=-0.0094
+  hidden activation over validation set:
+    std(h)          = 0.002639      SATURATED (<0.01)
+    mean(|h|)       = 0.000122
+    mean(h)         = +0.000122     ok
+    relu act rate   = 0.0030      (fraction of samples with z1>0)
+    std(z1)         = 0.237544
+    PC-relaxed std(h) = 0.002961   max|h_relaxed - h_ff| = 0.011691
+  input weights:
+    std(w_in)       = 0.211511   mean(|w_in|)=0.187420   max(|w_in|)=0.364988
+    (init scale sqrt(2/20) = 0.316228)
+  skip weights std = 0.046234
+  output weights  : -7.0001
+  |w_out|         : 7.0001
+  test R2 drop when removing each unit: +0.0013  (sum +0.0013)
+    unit 0: std(h)=0.00264 mean(h)=+0.00012 mean|h|=0.00012 act=0.003 std(w_in)=0.2115 |w_in|=0.946 w_out=-7.0001
+
+=== reference nets, same split / same optimiser ===
+
+--- control K=1 from init, 8000 steps ---
+  K=1   val R2=-0.0064   test R2=-0.0030
+  hidden activation over validation set:
+    std(h)          = 0.008266      SATURATED (<0.01)
+    mean(|h|)       = 0.000521
+    mean(h)         = +0.000521     ok
+    relu act rate   = 0.0075      (fraction of samples with z1>0)
+    std(z1)         = 0.185286
+    PC-relaxed std(h) = 0.009138   max|h_relaxed - h_ff| = 0.038402
+  input weights:
+    std(w_in)       = 0.023704   mean(|w_in|)=0.027120   max(|w_in|)=0.072235
+    (init scale sqrt(2/20) = 0.316228)
+  skip weights std = 0.041923
+  output weights  : +7.0003
+  |w_out|         : 7.0003
+  test R2 drop when removing each unit: +0.0074  (sum +0.0074)
+    unit 0: std(h)=0.00827 mean(h)=+0.00052 mean|h|=0.00052 act=0.007 std(w_in)=0.0237 |w_in|=0.148 w_out=+7.0003
+
+--- control K=20 from init, 3000 steps ---
+  K=20   val R2=+0.8910   test R2=+0.8984
+  hidden activation over validation set:
+    std(h)          = 0.726722      ok
+    mean(|h|)       = 0.341205
+    mean(h)         = +0.341205     ok
+    relu act rate   = 0.3784      (fraction of samples with z1>0)
+    std(z1)         = 1.465576
+    PC-relaxed std(h) = 0.726801   max|h_relaxed - h_ff| = 0.172167
+  input weights:
+    std(w_in)       = 0.272298   mean(|w_in|)=0.178436   max(|w_in|)=1.470894
+    (init scale sqrt(2/20) = 0.316228)
+  skip weights std = 0.171726
+  output weights  : -2.2516  -0.0405  +1.4516  -0.4846  +0.6443  +0.4692  -0.4372  -2.4110  +0.2789  +0.7992  +0.3263  +0.3240  +3.0030  +0.2088  +3.1174  -0.7838  -1.2683  +0.3343  -1.2013  -0.2612
+  |w_out|         : 2.2516  0.0405  1.4516  0.4846  0.6443  0.4692  0.4372  2.4110  0.2789  0.7992  0.3263  0.3240  3.0030  0.2088  3.1174  0.7838  1.2683  0.3343  1.2013  0.2612
+  test R2 drop when removing each unit: +0.0790  +0.0013  +0.0381  +0.1341  +0.1387  +0.1251  +0.2059  +0.2036  +0.3252  +0.3025  +0.0917  +0.0333  +0.0304  +0.0552  +1.5860  +0.3367  +0.4337  +0.0915  +0.0285  +0.0917  (sum +4.3322)
+    unit 0: std(h)=0.11340 mean(h)=+0.08464 mean|h|=0.08464 act=0.557 std(w_in)=0.0640 |w_in|=0.287 w_out=-2.2516
+    unit 1: std(h)=0.58769 mean(h)=+0.40763 mean|h|=0.40763 act=0.509 std(w_in)=0.2542 |w_in|=1.137 w_out=-0.0405
+    unit 2: std(h)=0.13734 mean(h)=+0.01858 mean|h|=0.01858 act=0.035 std(w_in)=0.2015 |w_in|=0.950 w_out=+1.4516
+    unit 3: std(h)=0.62962 mean(h)=+0.41314 mean|h|=0.41314 act=0.475 std(w_in)=0.2283 |w_in|=1.051 w_out=-0.4846
+    unit 4: std(h)=0.52320 mean(h)=+0.27967 mean|h|=0.27967 act=0.370 std(w_in)=0.2026 |w_in|=0.924 w_out=+0.6443
+    unit 5: std(h)=0.64300 mean(h)=+0.26690 mean|h|=0.26690 act=0.255 std(w_in)=0.3212 |w_in|=1.484 w_out=+0.4692
+    unit 6: std(h)=0.86900 mean(h)=+0.57605 mean|h|=0.57605 act=0.490 std(w_in)=0.2683 |w_in|=1.200 w_out=-0.4372
+    unit 7: std(h)=0.16183 mean(h)=+0.09945 mean|h|=0.09945 act=0.436 std(w_in)=0.0588 |w_in|=0.265 w_out=-2.4110
+    unit 8: std(h)=1.64731 mean(h)=+1.10599 mean|h|=1.10599 act=0.483 std(w_in)=0.4724 |w_in|=2.277 w_out=+0.2789
+    unit 9: std(h)=0.53943 mean(h)=+0.37385 mean|h|=0.37385 act=0.509 std(w_in)=0.1486 |w_in|=0.728 w_out=+0.7992
+    unit 10: std(h)=0.79800 mean(h)=+0.46872 mean|h|=0.46872 act=0.407 std(w_in)=0.4116 |w_in|=1.855 w_out=+0.3263
+    unit 11: std(h)=0.54192 mean(h)=+0.33260 mean|h|=0.33260 act=0.440 std(w_in)=0.3253 |w_in|=1.488 w_out=+0.3240
+    unit 12: std(h)=0.04946 mean(h)=+0.00602 mean|h|=0.00602 act=0.029 std(w_in)=0.0903 |w_in|=0.420 w_out=+3.0030
+    unit 13: std(h)=0.95801 mean(h)=+0.61150 mean|h|=0.61150 act=0.457 std(w_in)=0.3051 |w_in|=1.487 w_out=+0.2088
+    unit 14: std(h)=0.35052 mean(h)=+0.18981 mean|h|=0.18981 act=0.366 std(w_in)=0.1586 |w_in|=0.711 w_out=+3.1174
+    unit 15: std(h)=0.61782 mean(h)=+0.32908 mean|h|=0.32908 act=0.360 std(w_in)=0.2863 |w_in|=1.281 w_out=-0.7838
+    unit 16: std(h)=0.44393 mean(h)=+0.23848 mean|h|=0.23848 act=0.359 std(w_in)=0.2153 |w_in|=0.967 w_out=-1.2683
+    unit 17: std(h)=0.76847 mean(h)=+0.36556 mean|h|=0.36556 act=0.311 std(w_in)=0.3365 |w_in|=1.577 w_out=+0.3343
+    unit 18: std(h)=0.13206 mean(h)=+0.05649 mean|h|=0.05649 act=0.256 std(w_in)=0.1291 |w_in|=0.578 w_out=-1.2013
+    unit 19: std(h)=0.93976 mean(h)=+0.59992 mean|h|=0.59992 act=0.463 std(w_in)=0.3049 |w_in|=1.437 w_out=-0.2612
+
+=== saturation checklist applied to the K=1 adaptive net ===
+  std(h) < 0.01          : True   (0.002639)
+  |mean(h)| > 0.9        : False  (0.000122)
+  std(w_in) >= O(1)      : False  (0.211511)
+
+saved -> C:\Users\86134\Desktop\code\forget project\pc\results\reg\step7_probe.json
