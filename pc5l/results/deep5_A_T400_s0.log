@@ -1,0 +1,28 @@
+=== 5-layer PC 20-16-16-16-16-1  group A  seed=0 steps=8000 lr=0.003 T=400 ===
+meta-PE off   normalisation off   params 1169
+step 1000  train +0.3814  test +0.3715  E 7.581e-04  J 1.662e+00  spre 1.49/2.59/3.94/3.91/1.72  114s
+step 2000  train +0.5701  test +0.5643  E 1.202e-04  J 1.679e+00  spre 1.43/2.88/4.30/4.33/1.97  225s
+step 3000  train +0.3565  test +0.3661  E 8.670e-05  J 2.738e+00  spre 1.39/3.08/4.55/4.62/2.12  336s
+step 4000  train +0.3442  test +0.3593  E 4.890e-05  J 2.069e+00  spre 1.37/3.29/4.78/4.89/2.23  448s
+step 5000  train +0.6281  test +0.6371  E 1.925e-05  J 1.392e+00  spre 1.35/3.46/4.98/5.12/2.31  560s
+step 6000  train +0.5050  test +0.5294  E 1.774e-05  J 1.830e+00  spre 1.32/3.61/5.15/5.31/2.36  669s
+step 7000  train -0.1402  test -0.0873  E 2.752e-05  J 4.375e+00  spre 1.28/3.75/5.31/5.47/2.39  774s
+step 8000  train +0.5261  test +0.5392  E 9.536e-06  J 2.481e+00  spre 1.27/3.90/5.49/5.66/2.44  879s
+
+--- numbers (A_T400_s0, group A) ---
+1) test  R^2, median of the tail 2000 steps = 0.4652  (final 0.5392, best 0.7313 @ 7700)
+   train R^2, same window                  = 0.4499
+2) e shares at the last eval              = 0.916 : 0.079 : 0.004 : 0.001 : 0.000
+   raw e                                 = 8.737e-06 / 7.525e-07 / 4.073e-08 / 5.306e-09 / 3.410e-10
+3) sigma_max before the last normalisation = 1.267 / 3.896 / 5.493 / 5.665 / 2.443
+   product                                = 375.146
+   sigma_max at step 100 / last-20 mean   = 1.65 2.21 2.93 2.83 1.19  /  1.29 3.76 5.32 5.48 2.40
+   sigma_max after normalisation (final)  = 1.2665 / 3.8962 / 5.4926 / 5.6647 / 2.4433
+4) crash                                  = no (ran 8000 steps)
+5) M1 0.4003 -> M2 0.5415  diff +0.1412  NOT converged
+6) J monotone in settling (T=2000): rises 1374, worst rel rise 6.1e-02, J 1.666e+00 -> 2.481e+00, ||r||/||delta|| 7.10e+00
+   E monotone in settling: rises 469, worst rel rise 6.9e-07
+7) wall time                              = 878.9 s (8000 steps, 109.9 ms/step)
+8) samples / param                        = train 13.7, test 4.3
+   ||W||_2 final                          = 1.2665 / 3.8962 / 5.4926 / 5.6647 / 2.4433
+finish marker: DONE

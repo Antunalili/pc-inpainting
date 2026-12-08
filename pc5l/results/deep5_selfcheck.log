@@ -1,0 +1,6 @@
+=== selfcheck: 2-layer net (2 matrices), J descent, no training ===
+J(0) 4.7136e-01   J(2000) 1.5263e-11   decreases at 2000/2000 steps, worst rel rise 0.0e+00
+||r||/||delta|| at t=2000 = 5.690e-06   (gate < 1e-2: PASS)
+ratio at t = 0 / 10 / 100 / 400 / 1000 / 2000: inf / 4.47e+00 / 1.53e-01 / 3.09e-04 / 5.69e-06 / 5.69e-06
+5-layer at init: J 3.515e-01 -> 1.535e-04, rises 0, ||r||/||delta|| 1.30e-02, E 1.410e+00 -> 1.625e+00
+finish marker: DONE
