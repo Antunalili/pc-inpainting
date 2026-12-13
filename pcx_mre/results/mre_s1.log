@@ -1,0 +1,31 @@
+pcx MRE | Windows-11-10.0.22631-SP0 | python 3.12.13
+jax 0.4.38 | devices: ['TFRT_CPU_0']
+versions: pcx 0.6.3, jaxlib 0.4.38, optax 0.2.5, equinox 0.11.12
+config: {'seed': 1, 'steps': 400, 'batch_size': 128, 'T': 50, 'hidden': 16, 'lr_w': 0.01, 'lr_h': 0.04, 'min_r2': 0.2, 'min_gain': 0.1, 'log_every': 25}
+data: train (8000, 20), test (2000, 20), y train mean/std +0.000/1.000
+before training: test R^2 -0.0368 | probe energy 78.8153 -> 62.6218 over 50 steps
+training: 400 steps, batch 128, T 50, hidden 16, lr_w 0.01, lr_h 0.04
+step    1 | weight-step energy 39.2441 | 0.5s
+step   25 | weight-step energy 36.1082 | 2.9s
+step   50 | weight-step energy 15.6454 | 5.2s
+step   75 | weight-step energy 7.8275 | 7.6s
+step  100 | weight-step energy 5.1200 | 10.0s
+step  125 | weight-step energy 3.8613 | 12.7s
+step  133 | test R^2 +0.6258
+step  150 | weight-step energy 2.7507 | 15.3s
+step  175 | weight-step energy 2.2436 | 17.9s
+step  200 | weight-step energy 1.6995 | 20.8s
+step  225 | weight-step energy 1.5339 | 23.6s
+step  250 | weight-step energy 1.3355 | 27.5s
+step  266 | test R^2 +0.7818
+step  275 | weight-step energy 1.3222 | 31.3s
+step  300 | weight-step energy 1.0461 | 34.7s
+step  325 | weight-step energy 1.1981 | 37.9s
+step  350 | weight-step energy 0.9693 | 41.3s
+step  375 | weight-step energy 0.9980 | 45.0s
+step  400 | weight-step energy 0.8136 | 49.4s
+step  400 | test R^2 +0.8215
+after training: test R^2 +0.8215 (gain +0.8584) | probe energy 11.0899 -> 0.7609
+checks: {'energy_decreased': True, 'energy_improved': True, 'r2_threshold': True, 'r2_gain': True}
+elapsed: 49.50s
+PASSED: pcx works end to end on this data.

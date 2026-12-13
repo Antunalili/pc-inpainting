@@ -1,0 +1,18 @@
+pcx five-layer reproduction | Windows-11-10.0.22631-SP0 | python 3.12.13
+jax 0.4.38 | devices ['TFRT_CPU_0']
+versions: pcx 0.6.3, jaxlib 0.4.38, optax 0.2.5, equinox 0.11.12
+config: {'seed': 0, 'steps': 150, 'T': 400, 'lr': 0.003, 'eval_every': 50, 'log_every': 1000, 'norm': False, 'tag': 'speed2'}
+data: train (16000, 20) val (4000, 20) test (5000, 20) (split seed 0)
+architecture (20, 16, 16, 16, 16, 1) tanh hidden | injected torch init (generator seed 7000) | params 1169
+before training: test R^2 -0.2518 | probe energy 0.3029
+step   50  test -0.7218  E 4.611e-02  wmax 0.83  6s
+
+--- numbers (pcx, group A) ---
+1) test  R^2, tail-2000 median = -0.7218  (final -0.5777, best -0.5777 @ 150)
+2) e shares at the last eval   = 0.164 : 0.093 : 0.020 : 0.445 : 0.277
+   raw e                       = 2.079e-03 / 1.175e-03 / 2.525e-04 / 5.631e-03 / 3.505e-03
+3) max|w| final                = 0.840
+4) crash                       = no (ran 150 steps)
+5) M1 nan -> M2 -0.7218  diff +nan  NOT converged
+6) wall time                   = 19.0 s (150 steps, 126.9 ms/step)
+finish marker: DONE

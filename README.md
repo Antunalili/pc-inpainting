@@ -56,6 +56,15 @@ forget project/
 │   ├── compare5.py             并排报告（A/B 消融 + 两个预注册问题）
 │   ├── README.md                该线的结果与判定
 │   └── results/                 deep5_{A,B}_T400_s0.* + deep5_report.txt
+├── pcx_mre/                   ★ 用 pcx 库复现同一组实验（独立子项目，自带 README）
+│   ├── mre_regression.py        pcx 端到端最小验证（20-16-1）
+│   ├── repro_five_layer.py      五层 PC 的 pcx 版（指令 14）
+│   ├── compare_five_layer.py    torch pc5l vs pcx 并排表
+│   ├── pc_*.py                  Meta-PCN / 导数冻结 / T 扫描实验
+│   ├── REPORT_*.md              每个实验一份报告，数字可由 JSON 重算
+│   ├── _p8_audit.py             重算 364 个数字的审计脚本
+│   ├── results/                 运行产物（log / json / csv）
+│   └── attic/                   开发期探针，仅存档
 ├── smgrnn-repro/              SMGrNN 复现（独立子项目，自带 README）
 └── archive/                   已废弃设计，仅存档
 ```

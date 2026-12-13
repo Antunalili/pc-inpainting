@@ -1,0 +1,24 @@
+pcx five-layer reproduction | Windows-11-10.0.22631-SP0 | python 3.12.13
+jax 0.4.38 | devices ['TFRT_CPU_0']
+versions: pcx 0.6.3, jaxlib 0.4.38, optax 0.2.5, equinox 0.11.12
+config: {'seed': 0, 'steps': 600, 'T': 400, 'lr': 0.003, 'eval_every': 100, 'log_every': 100, 'norm': True, 'meta': True, 'tag': 'B_check'}
+data: train (16000, 20) val (4000, 20) test (5000, 20) (split seed 0)
+architecture (20, 16, 16, 16, 16, 1) tanh hidden | injected torch init (generator seed 7000) | params 1169
+before training: test R^2 -0.2518 | probe energy 0.5149
+step  100  test +0.0036  E 2.956e-01  wmax 0.51  rss 996 MB  15s
+step  200  test +0.1316  E 2.495e-01  wmax 0.56  rss 1512 MB  29s
+step  300  test +0.1521  E 2.667e-01  wmax 0.59  rss 2018 MB  45s
+step  400  test +0.1992  E 2.602e-01  wmax 0.63  rss 2524 MB  62s
+step  500  test +0.2525  E 2.560e-01  wmax 0.67  rss 3032 MB  79s
+step  600  test +0.2068  E 2.816e-01  wmax 0.71  rss 3532 MB  100s
+
+--- numbers (pcx, group B (meta-PE + norm)) ---
+1) test  R^2, tail-2000 median = 0.1757  (final 0.2068, best 0.2525 @ 500)
+2) e shares at the last eval   = 0.107 : 0.112 : 0.205 : 0.333 : 0.243
+   raw e                       = 3.012e-02 / 3.165e-02 / 5.772e-02 / 9.369e-02 / 6.842e-02
+3) max|w| final                = 0.706
+4) crash                       = no (ran 600 steps)
+5) M1 nan -> M2 0.1757  diff +nan  NOT converged
+6) wall time                   = 99.6 s (600 steps, 166.1 ms/step)
+7) rss                         = 996 MB first -> 3532 MB final (peak 3532 MB)
+finish marker: DONE

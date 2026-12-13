@@ -1,0 +1,27 @@
+pcx five-layer reproduction | Windows-11-10.0.22631-SP0 | python 3.12.13
+jax 0.4.38 | devices ['TFRT_CPU_0']
+versions: pcx 0.6.3, jaxlib 0.4.38, optax 0.2.5, equinox 0.11.12
+config: {'seed': 0, 'steps': 8000, 'T': 400, 'lr': 0.003, 'eval_every': 250, 'log_every': 1000, 'norm': True, 'meta': True, 'tag': 'B_repro2'}
+data: train (16000, 20) val (4000, 20) test (5000, 20) (split seed 0)
+architecture (20, 16, 16, 16, 16, 1) tanh hidden | injected torch init (generator seed 7000) | params 1169
+before training: test R^2 -0.2518 | probe energy 0.5149
+step  250  test +0.1258  E 2.693e-01  wmax 0.57  rss 478 MB  4s
+step 1000  test +0.2626  E 2.786e-01  wmax 0.52  rss 478 MB  13s
+step 2000  test +0.1865  E 2.830e-01  wmax 0.49  rss 478 MB  24s
+step 3000  test +0.1414  E 2.764e-01  wmax 0.64  rss 478 MB  36s
+step 4000  test +0.1458  E 2.665e-01  wmax 0.71  rss 478 MB  48s
+step 5000  test +0.1464  E 2.690e-01  wmax 0.65  rss 478 MB  60s
+step 6000  test +0.1481  E 2.761e-01  wmax 0.63  rss 478 MB  72s
+step 7000  test +0.1623  E 2.703e-01  wmax 0.66  rss 478 MB  83s
+step 8000  test +0.1451  E 2.698e-01  wmax 0.85  rss 478 MB  95s
+
+--- numbers (pcx, group B (meta-PE + norm)) ---
+1) test  R^2, tail-2000 median = 0.1514  (final 0.1451, best 0.2776 @ 750)
+2) e shares at the last eval   = 0.083 : 0.112 : 0.151 : 0.373 : 0.281
+   raw e                       = 2.232e-02 / 3.021e-02 / 4.084e-02 / 1.007e-01 / 7.573e-02
+3) max|w| final                = 0.846
+4) crash                       = no (ran 8000 steps)
+5) M1 0.1545 -> M2 0.1478  diff -0.0067  NOT converged
+6) wall time                   = 95.1 s (8000 steps, 11.9 ms/step)
+7) rss                         = 478 MB first -> 478 MB final (peak 478 MB)
+finish marker: DONE
