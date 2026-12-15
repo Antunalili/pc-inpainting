@@ -1,0 +1,13 @@
+=== seed 0 ===
+  ep  1/20  E_local=0.1427  20s
+  ep  5/20  E_local=0.0204  100s
+  ep 10/20  E_local=0.0107  201s
+  ep 15/20  E_local=0.0063  302s
+  ep 20/20  E_local=0.0041  402s
+baseline acc = 0.9824  (402.5s)
+  single-delete: 128 units in 1.8s  act_var=+0.384 fisher=-0.045 taylor=+0.258 w_norm=+0.071 redundancy=-0.254 act_abs=+0.369
+  shapley: 128 units x 20 subsets in 69.5s  rho=-0.272
+wrote C:\Users\86134\Desktop\code\forget project\error_based_PC-master\_e1\results_imp\seed0.json
+=== seed 1 ===
+  ep  1/20  E_local=0.1308  21s
+  ep  5/20  E_local=0.0213  102s

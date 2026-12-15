@@ -1,0 +1,22 @@
+baseline 0.9824
+--- single-delete spearman (layer0) ---
+act_var      +0.3844
+fisher       -0.0448
+taylor       +0.2584
+w_norm       +0.0709
+redundancy   -0.2538
+act_abs      +0.3687
+--- shapley -0.2719 ---
+--- curves ---
+layer0   0% act_var=0.9824 fisher=0.9824 taylor=0.9824 w_norm=0.9824 redundancy=0.9824 act_abs=0.9824 random=0.9824
+layer0  10% act_var=0.9787 fisher=0.9449 taylor=0.9737 w_norm=0.9609 redundancy=0.9029 act_abs=0.9792 random=0.9530
+layer0  30% act_var=0.9614 fisher=0.7232 taylor=0.9416 w_norm=0.7242 redundancy=0.7801 act_abs=0.9503 random=0.8650
+layer0  50% act_var=0.8852 fisher=0.5796 taylor=0.8612 w_norm=0.5950 redundancy=0.5119 act_abs=0.7743 random=0.7063
+layer1   0% act_var=0.9824 fisher=0.9824 taylor=0.9824 w_norm=0.9824 redundancy=0.9824 act_abs=0.9824 random=0.9824
+layer1  10% act_var=0.9818 fisher=0.9691 taylor=0.9807 w_norm=0.9821 redundancy=0.9465 act_abs=0.9816 random=0.9695
+layer1  30% act_var=0.9742 fisher=0.8754 taylor=0.9719 w_norm=0.9733 redundancy=0.7561 act_abs=0.9614 random=0.8983
+layer1  50% act_var=0.8908 fisher=0.8614 taylor=0.9382 w_norm=0.9355 redundancy=0.4690 act_abs=0.9179 random=0.7573
+layer2   0% act_var=0.9824 fisher=0.9824 taylor=0.9824 w_norm=0.9824 redundancy=0.9824 act_abs=0.9824 random=0.9824
+layer2  10% act_var=0.9824 fisher=0.9784 taylor=0.9825 w_norm=0.9824 redundancy=0.9764 act_abs=0.9824 random=0.9795
+layer2  30% act_var=0.9813 fisher=0.9697 taylor=0.9772 w_norm=0.9781 redundancy=0.8391 act_abs=0.9828 random=0.9618
+layer2  50% act_var=0.9596 fisher=0.8977 taylor=0.9231 w_norm=0.9471 redundancy=0.5133 act_abs=0.9680 random=0.7955

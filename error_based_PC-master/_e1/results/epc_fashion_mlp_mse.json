@@ -1,0 +1,30 @@
+{
+  "dataset": "FashionMNIST",
+  "arch": "FashionMNIST",
+  "n_layers": 4,
+  "dims": [
+    "784->128",
+    "128->128",
+    "128->128",
+    "128->10"
+  ],
+  "n_params": 134794,
+  "algo": "EO",
+  "loss": "MSE",
+  "iters": 16,
+  "e_lr": 0.01,
+  "w_lr": 5e-05,
+  "epochs": 12,
+  "final_run": true,
+  "seed": 0,
+  "limit_train": 1.0,
+  "limit_test": 1.0,
+  "batch_size": 64,
+  "test_acc": 0.866286039352417,
+  "fit_seconds": 666.56,
+  "test_seconds": 1.54,
+  "python": "3.10.20",
+  "torch": "2.6.0+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti"
+}
