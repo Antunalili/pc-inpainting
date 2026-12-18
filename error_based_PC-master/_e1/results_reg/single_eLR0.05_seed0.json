@@ -1,0 +1,55 @@
+{
+  "seed": 0,
+  "tag": "single_eLR0.05",
+  "recipe": {
+    "algo": "EO",
+    "ce": 0,
+    "iters": 4,
+    "e_lr": 0.05,
+    "w_lr": 0.0001,
+    "epochs": 1,
+    "batch_size": 64,
+    "optimizer": "torch.optim.Adam(pc.layers.parameters(), lr=w_lr)",
+    "weight_decay": 0.0,
+    "limit_train": 0.05
+  },
+  "n_params": 625,
+  "architecture": "20-16-16-1 (tanh hidden, linear output)",
+  "init": "MyLinear orthogonal(gain=relu) + zero bias (official repo class)",
+  "loss": "MSE (0.5 * sum, as in pc_e.PCE.class_loss)",
+  "metric": "pooled R2 on test (20000 samples)",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 3060 Ti",
+  "fit_seconds": 1.12,
+  "epoch_losses": [
+    {
+      "epoch": 1,
+      "train_loss_epoch": 0.27186178103570013,
+      "E_local_epoch": 17.39915398628481,
+      "E_errors_epoch": 21.068358436707527
+    }
+  ],
+  "test": {
+    "mse": 1.7034072265625,
+    "r2_pooled": -0.41471409261370695,
+    "n": 20000,
+    "y_pred_mean": 0.0016143486136570573,
+    "y_pred_std": 0.8927066922187805
+  },
+  "val": {
+    "mse": 1.644147265625,
+    "r2_pooled": -0.40276404056068005,
+    "n": 20000,
+    "y_pred_mean": 0.0041922456584870815,
+    "y_pred_std": 0.8854289054870605
+  },
+  "train": {
+    "mse": 1.656366796875,
+    "r2_pooled": -0.404125752449886,
+    "n": 80000,
+    "y_pred_mean": 0.004090871196240187,
+    "y_pred_std": 0.8906663656234741
+  },
+  "test_r2_over_r2max": -0.48789893248671407,
+  "diverged": false
+}

@@ -1,0 +1,49 @@
+== hunger frequency per unit (out of 20 rounds) ==
+A s0 L1 identical-to-prev rounds=9/19 freq=[8, 9, 1, 4, 16, 5, 20, 0, 20, 20, 0, 20, 13, 2, 2, 20]
+A s0 L2 identical-to-prev rounds=19/19 freq=[0, 0, 20, 20, 20, 0, 0, 20, 0, 0, 20, 20, 0, 0, 20, 20]
+A s1 L1 identical-to-prev rounds=16/19 freq=[20, 0, 0, 20, 11, 14, 0, 16, 20, 6, 0, 20, 20, 0, 4, 9]
+A s1 L2 identical-to-prev rounds=14/19 freq=[18, 19, 0, 0, 0, 20, 12, 4, 0, 7, 20, 0, 20, 20, 0, 20]
+A s2 L1 identical-to-prev rounds=11/19 freq=[4, 8, 2, 11, 17, 19, 16, 1, 12, 12, 16, 0, 5, 0, 18, 19]
+A s2 L2 identical-to-prev rounds=18/19 freq=[0, 20, 0, 0, 0, 5, 0, 15, 0, 20, 0, 20, 20, 20, 20, 20]
+== eps top8/bottom8 ratio at final round (A) ==
+A s0 L1 top8_mean=0.00459 bottom8_mean=0.00065 ratio=7.1 max/min=38.9
+A s0 L2 top8_mean=0.00236 bottom8_mean=0.00043 ratio=5.5 max/min=57.5
+A s1 L1 top8_mean=0.00290 bottom8_mean=0.00025 ratio=11.6 max/min=111.5
+A s1 L2 top8_mean=0.00221 bottom8_mean=0.00054 ratio=4.1 max/min=30.5
+A s2 L1 top8_mean=0.00222 bottom8_mean=0.00010 ratio=23.0 max/min=318.4
+A s2 L2 top8_mean=0.00038 bottom8_mean=0.00014 ratio=2.8 max/min=9.7
+== R2 curve milestones ==
+A 0 r4=0.537 r9=0.778 r14=0.833 r19=0.843 max=0.843@r19
+  train_loss r0/r9/r14/r19: 0.4886 0.1326 0.0672 0.0328
+A 1 r4=0.464 r9=0.661 r14=0.806 r19=0.839 max=0.839@r19
+  train_loss r0/r9/r14/r19: 0.4743 0.1907 0.1008 0.0643
+A 2 r4=0.436 r9=0.447 r14=0.451 r19=0.541 max=0.589@r17
+  train_loss r0/r9/r14/r19: 0.4976 0.2985 0.0032 0.1290
+B 0 r4=0.516 r9=0.631 r14=0.696 r19=0.749 max=0.749@r19
+  train_loss r0/r9/r14/r19: 0.4886 0.2074 0.1657 0.1268
+B 1 r4=0.450 r9=0.632 r14=0.757 r19=0.804 max=0.804@r19
+  train_loss r0/r9/r14/r19: 0.4743 0.2100 0.1322 0.1006
+B 2 r4=0.482 r9=0.657 r14=0.742 r19=0.776 max=0.776@r19
+  train_loss r0/r9/r14/r19: 0.4976 0.1954 0.1349 0.1060
+C 0 r4=0.439 r9=0.432 r14=0.506 r19=0.403 max=0.600@r16
+  train_loss r0/r9/r14/r19: 0.4886 0.2950 0.0836 0.0005
+C 1 r4=0.404 r9=0.404 r14=0.403 r19=0.374 max=0.416@r7
+  train_loss r0/r9/r14/r19: 0.4743 0.2920 0.0105 0.1755
+C 2 r4=0.487 r9=0.602 r14=0.401 r19=0.617 max=0.617@r19
+  train_loss r0/r9/r14/r19: 0.4976 0.1204 0.0025 0.1103
+Z 0 r4=0.425 r9=0.455 r14=0.733 r19=0.821 max=0.821@r19
+  train_loss r0/r9/r14/r19: 0.4863 0.3202 0.1648 0.1020
+Z 1 r4=0.649 r9=0.807 r14=0.837 r19=0.846 max=0.846@r19
+  train_loss r0/r9/r14/r19: 0.5251 0.1098 0.0888 0.0810
+Z 2 r4=0.570 r9=0.809 r14=0.838 r19=0.847 max=0.847@r19
+  train_loss r0/r9/r14/r19: 0.4488 0.1084 0.0838 0.0704
+D 0 r4=0.530 r9=0.799 r14=0.834 r19=0.844 max=0.844@r19
+  train_loss r0/r9/r14/r19: 0.4668 0.1199 0.0956 0.0893
+D 1 r4=0.653 r9=0.787 r14=0.827 r19=0.842 max=0.842@r19
+  train_loss r0/r9/r14/r19: 0.5436 0.1251 0.1000 0.0906
+D 2 r4=0.643 r9=0.806 r14=0.834 r19=0.843 max=0.843@r19
+  train_loss r0/r9/r14/r19: 0.5068 0.1148 0.0956 0.0895
+== calib recipe ==
+{"algo": "EO", "ce": 0, "iters": 4, "e_lr": 0.001, "w_lr": 0.0001, "epochs": 40, "batch_size": 64, "optimizer": "torch.optim.Adam(pc.layers.parameters(), lr=w_lr)", "weight_decay": 0.0, "limit_train": 1.0}
+arch: 20-16-16-1 (tanh hidden, linear output) | edges: {'W1': 64, 'W2': 55, 'W3': 16, 'total_masked_layers': 119, 'total_all_layers': 135} | rho: 0.2 | nparams: 168
+test keys: {'mse': 0.3005935791015625, 'r2_pooled': 0.7503509637197312, 'n': 20000, 'y_pred_mean': -0.00458670686930418, 'y_pred_std': 0.9130679368972778}

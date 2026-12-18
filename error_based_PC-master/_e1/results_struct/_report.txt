@@ -1,0 +1,115 @@
+﻿=== A. Step-0 e_lr scan (rho=0.20, 40 epochs, 3 seeds) ===
+e_lr     median   min      s0       s1       s2         rebound 
+0.001    0.7765   0.7504   0.7504   0.8040   0.7765   0/3
+0.002    0.7490   0.7375   0.7375   0.8012   0.7490   1/3
+0.005    0.7365   0.7269   0.7377   0.7269   0.7365   3/3
+
+=== B. A/B/C/Z/D test R^2 (headline = before final round's ops) ===
+cond median   s0       s1       s2       min      max      final_med
+A    0.8389   0.8431   0.8389   0.5412   0.5412   0.8431   0.8350  
+B    0.7764   0.7492   0.8036   0.7764   0.7492   0.8036   0.7764  
+C    0.4030   0.4030   0.3740   0.6172   0.3740   0.6172   0.2400  
+Z    0.8461   0.8213   0.8461   0.8474   0.8213   0.8474   0.8461  
+D    0.8429   0.8437   0.8419   0.8429   0.8419   0.8437   0.8429  
+
+=== C. W1 structure recovery per round (S={0,1,2,3}) ===
+cond=A seed=0  first=0.250  last=0.205  mean=0.262  chance=0.200  series=[0.25, 0.319, 0.264, 0.263, 0.229]
+cond=A seed=1  first=0.250  last=0.212  mean=0.235  chance=0.200  series=[0.25, 0.256, 0.248, 0.213, 0.222]
+cond=A seed=2  first=0.250  last=0.248  mean=0.250  chance=0.200  series=[0.25, 0.225, 0.253, 0.267, 0.241]
+cond=C seed=0  first=0.250  last=0.180  mean=0.221  chance=0.200  series=[0.25, 0.239, 0.267, 0.2, 0.167]
+cond=C seed=1  first=0.250  last=0.152  mean=0.170  chance=0.200  series=[0.25, 0.176, 0.187, 0.193, 0.122]
+cond=C seed=2  first=0.250  last=0.217  mean=0.243  chance=0.200  series=[0.25, 0.26, 0.228, 0.233, 0.244]
+
+=== D. Per-round structure ops (cond A) ===
+A seed=0  epochs=40  start=[64, 55, 16]  final=[147, 136, 16]  deleted=81  sprouted=245  seconds=489
+  r00 edges=[64, 55]   -15 +16 blocked=0 R2_before=0.3294 R2_after=0.3266 w1rec=0.250 prot=0.000
+  r01 edges=[65, 55]   -13 +16 blocked=0 R2_before=0.4179 R2_after=0.4135 w1rec=0.277 prot=0.134
+  r02 edges=[67, 56]   -9 +16 blocked=0 R2_before=0.4410 R2_after=0.4401 w1rec=0.299 prot=0.262
+  r03 edges=[69, 61]   -6 +16 blocked=0 R2_before=0.4863 R2_after=0.4866 w1rec=0.304 prot=0.371
+  r04 edges=[72, 68]   -5 +16 blocked=0 R2_before=0.5367 R2_after=0.5351 w1rec=0.319 prot=0.458
+  r05 edges=[76, 75]   -3 +16 blocked=0 R2_before=0.5834 R2_after=0.5830 w1rec=0.289 prot=0.530
+  r06 edges=[81, 83]   -3 +16 blocked=0 R2_before=0.6198 R2_after=0.6198 w1rec=0.284 prot=0.488
+  r07 edges=[86, 91]   -3 +16 blocked=1 R2_before=0.6518 R2_after=0.6511 w1rec=0.279 prot=0.452
+  r08 edges=[91, 99]   -4 +16 blocked=0 R2_before=0.7166 R2_after=0.6803 w1rec=0.264 prot=0.422
+  r09 edges=[95, 107]  -2 +16 blocked=1 R2_before=0.7777 R2_after=0.7754 w1rec=0.263 prot=0.397
+  r10 edges=[101, 115] -2 +16 blocked=0 R2_before=0.8031 R2_after=0.8026 w1rec=0.277 prot=0.372
+  r11 edges=[107, 123] -3 +15 blocked=0 R2_before=0.8163 R2_after=0.8140 w1rec=0.280 prot=0.350
+  r12 edges=[114, 128] -3 +16 blocked=0 R2_before=0.8243 R2_after=0.8221 w1rec=0.263 prot=0.329
+  r13 edges=[123, 132] -1 +14 blocked=1 R2_before=0.8291 R2_after=0.8263 w1rec=0.244 prot=0.312
+  r14 edges=[133, 135] -2 +8 blocked=0 R2_before=0.8331 R2_after=0.8306 w1rec=0.241 prot=0.288
+  r15 edges=[138, 136] -2 +4 blocked=0 R2_before=0.8363 R2_after=0.8334 w1rec=0.239 prot=0.251
+  r16 edges=[140, 136] -1 +3 blocked=0 R2_before=0.8372 R2_after=0.8368 w1rec=0.229 prot=0.205
+  r17 edges=[142, 136] -1 +3 blocked=0 R2_before=0.8391 R2_after=0.8373 w1rec=0.218 prot=0.160
+  r18 edges=[144, 136] -1 +3 blocked=0 R2_before=0.8411 R2_after=0.8385 w1rec=0.208 prot=0.112
+  r19 edges=[146, 136] -2 +3 blocked=0 R2_before=0.8431 R2_after=0.8350 w1rec=0.205 prot=0.072
+A seed=1  epochs=40  start=[64, 55, 16]  final=[154, 132, 16]  deleted=85  sprouted=252  seconds=488
+  r00 edges=[64, 55]   -14 +16 blocked=0 R2_before=0.3473 R2_after=0.3467 w1rec=0.250 prot=0.000
+  r01 edges=[66, 55]   -9 +16 blocked=0 R2_before=0.3998 R2_after=0.3986 w1rec=0.258 prot=0.133
+  r02 edges=[70, 58]   -8 +16 blocked=0 R2_before=0.4121 R2_after=0.4108 w1rec=0.257 prot=0.252
+  r03 edges=[74, 62]   -6 +16 blocked=0 R2_before=0.4289 R2_after=0.4230 w1rec=0.270 prot=0.356
+  r04 edges=[78, 68]   -4 +16 blocked=0 R2_before=0.4641 R2_after=0.4632 w1rec=0.256 prot=0.440
+  r05 edges=[83, 75]   -4 +16 blocked=0 R2_before=0.5220 R2_after=0.5217 w1rec=0.241 prot=0.508
+  r06 edges=[89, 81]   -3 +16 blocked=0 R2_before=0.5802 R2_after=0.5795 w1rec=0.236 prot=0.472
+  r07 edges=[95, 88]   -3 +16 blocked=0 R2_before=0.6149 R2_after=0.6144 w1rec=0.232 prot=0.438
+  r08 edges=[101, 95]  -3 +17 blocked=0 R2_before=0.6399 R2_after=0.6393 w1rec=0.248 prot=0.409
+  r09 edges=[108, 102] -5 +17 blocked=0 R2_before=0.6609 R2_after=0.6603 w1rec=0.241 prot=0.386
+  r10 edges=[114, 108] -5 +15 blocked=0 R2_before=0.6804 R2_after=0.6775 w1rec=0.254 prot=0.369
+  r11 edges=[119, 113] -5 +17 blocked=0 R2_before=0.7046 R2_after=0.7007 w1rec=0.227 prot=0.349
+  r12 edges=[127, 117] -4 +17 blocked=0 R2_before=0.7450 R2_after=0.7429 w1rec=0.213 prot=0.335
+  r13 edges=[135, 122] -3 +11 blocked=0 R2_before=0.7848 R2_after=0.7828 w1rec=0.222 prot=0.321
+  r14 edges=[140, 125] -2 +7 blocked=0 R2_before=0.8057 R2_after=0.8053 w1rec=0.207 prot=0.288
+  r15 edges=[142, 128] -2 +5 blocked=0 R2_before=0.8184 R2_after=0.8177 w1rec=0.218 prot=0.246
+  r16 edges=[144, 129] -2 +4 blocked=0 R2_before=0.8266 R2_after=0.8256 w1rec=0.222 prot=0.207
+  r17 edges=[146, 129] -1 +4 blocked=0 R2_before=0.8320 R2_after=0.8315 w1rec=0.219 prot=0.158
+  r18 edges=[148, 130] -1 +5 blocked=0 R2_before=0.8358 R2_after=0.8328 w1rec=0.223 prot=0.110
+  r19 edges=[151, 131] -1 +5 blocked=0 R2_before=0.8389 R2_after=0.8371 w1rec=0.212 prot=0.087
+A seed=2  epochs=40  start=[64, 55, 16]  final=[153, 136, 16]  deleted=98  sprouted=268  seconds=487
+  r00 edges=[64, 55]   -15 +16 blocked=0 R2_before=0.3545 R2_after=0.3535 w1rec=0.250 prot=0.000
+  r01 edges=[65, 55]   -13 +16 blocked=0 R2_before=0.4167 R2_after=0.4161 w1rec=0.246 prot=0.134
+  r02 edges=[66, 57]   -12 +16 blocked=0 R2_before=0.4243 R2_after=0.4219 w1rec=0.227 prot=0.262
+  r03 edges=[67, 60]   -6 +16 blocked=0 R2_before=0.4308 R2_after=0.4298 w1rec=0.239 prot=0.379
+  r04 edges=[71, 66]   -3 +16 blocked=0 R2_before=0.4359 R2_after=0.4358 w1rec=0.225 prot=0.468
+  r05 edges=[76, 74]   -4 +16 blocked=0 R2_before=0.4408 R2_after=0.4407 w1rec=0.263 prot=0.533
+  r06 edges=[80, 82]   -3 +16 blocked=0 R2_before=0.4446 R2_after=0.4444 w1rec=0.275 prot=0.494
+  r07 edges=[85, 90]   -2 +16 blocked=0 R2_before=0.4458 R2_after=0.4457 w1rec=0.259 prot=0.458
+  r08 edges=[91, 98]   -2 +16 blocked=0 R2_before=0.4470 R2_after=0.4463 w1rec=0.253 prot=0.424
+  r09 edges=[97, 106]  -3 +17 blocked=0 R2_before=0.4467 R2_after=0.4457 w1rec=0.258 prot=0.395
+  r10 edges=[103, 114] -3 +16 blocked=0 R2_before=0.4461 R2_after=0.4439 w1rec=0.252 prot=0.374
+  r11 edges=[109, 121] -2 +15 blocked=0 R2_before=0.4462 R2_after=0.4379 w1rec=0.257 prot=0.354
+  r12 edges=[116, 127] -3 +13 blocked=0 R2_before=0.4451 R2_after=0.4273 w1rec=0.267 prot=0.331
+  r13 edges=[120, 133] -3 +9 blocked=0 R2_before=0.4467 R2_after=0.4135 w1rec=0.258 prot=0.307
+  r14 edges=[124, 135] -3 +10 blocked=0 R2_before=0.4513 R2_after=0.3968 w1rec=0.250 prot=0.273
+  r15 edges=[130, 136] -4 +11 blocked=0 R2_before=0.4757 R2_after=0.3797 w1rec=0.254 prot=0.239
+  r16 edges=[137, 136] -3 +9 blocked=0 R2_before=0.5259 R2_after=0.4328 w1rec=0.241 prot=0.212
+  r17 edges=[143, 136] -4 +7 blocked=0 R2_before=0.5892 R2_after=0.5124 w1rec=0.231 prot=0.184
+  r18 edges=[146, 136] -5 +8 blocked=0 R2_before=0.5206 R2_after=0.4032 w1rec=0.240 prot=0.159
+  r19 edges=[149, 136] -5 +9 blocked=0 R2_before=0.5412 R2_after=0.3738 w1rec=0.248 prot=0.153
+
+=== E. Hungry-set rotation (cond A, Jaccard vs previous round) ===
+A seed=0  mean_jaccard=0.942  series=[0.889, 0.889, 0.889, 0.889, 1.0, 0.889, 0.889, 0.889, 1.0, 0.889, 0.889, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.889]
+A seed=1  mean_jaccard=0.953  series=[0.889, 1.0, 1.0, 0.778, 0.889, 0.889, 1.0, 1.0, 0.778, 1.0, 0.889, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+A seed=2  mean_jaccard=0.943  series=[0.8, 1.0, 1.0, 0.889, 0.889, 1.0, 1.0, 1.0, 0.889, 1.0, 1.0, 0.889, 1.0, 1.0, 0.889, 1.0, 0.889, 0.889, 0.889]
+
+=== F. Epsilon distribution (cond A, RMS over samples) ===
+A seed=0  eps_cv layer1: mean=1.1326 min=1.0564 max=1.1834  tie_fix_count=0
+A seed=1  eps_cv layer1: mean=1.0618 min=0.8081 max=1.3098  tie_fix_count=0
+A seed=2  eps_cv layer1: mean=1.4482 min=0.8380 max=1.9490  tie_fix_count=0
+
+=== G. Protected-edge share (cond A) ===
+A seed=0  layer1: mean=0.332 first5=[0.0, 0.123, 0.239, 0.348, 0.444]  layer2: mean=0.265
+A seed=1  layer1: mean=0.296 first5=[0.0, 0.121, 0.229, 0.324, 0.41]  layer2: mean=0.291
+A seed=2  layer1: mean=0.340 first5=[0.0, 0.123, 0.242, 0.358, 0.451]  layer2: mean=0.273
+
+=== H. Hyperparameters ===
+{
+  "e_lr": 0.001,
+  "w_lr": 0.0001,
+  "iters": 4,
+  "batch_size": 64,
+  "optimizer": "torch.optim.Adam(pc.layers.parameters(), lr=w_lr)",
+  "weight_decay": 0.0,
+  "loss": "MSE (0.5*sum)",
+  "hidden": "tanh",
+  "output": "linear"
+}
+rounds=20 epochs_per_round=2 total_epochs=40

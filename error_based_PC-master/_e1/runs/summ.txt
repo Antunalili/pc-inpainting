@@ -1,0 +1,9 @@
+﻿A_seed0 r10=0.7348 r20=0.7908 final=0.7633 edges=4752
+A_seed1 r10=0.8670 r20=0.9070 final=0.8771 edges=4318
+A_seed2 r10=0.8060 r20=0.8577 final=0.8521 edges=4791
+B_seed0 r10=0.7667 r20=0.8254 final=0.8254 edges=1648
+B_seed1 r10=0.7743 r20=0.8730 final=0.8730 edges=1648
+C_seed0 r10=0.4885 r20=0.5290 final=0.1088 edges=2378
+C_seed1 r10=0.5444 r20=0.7396 final=0.3722 edges=2237
+D_seed0 r10=0.4881 r20=0.8565 final=0.8565 edges=13216
+D_seed1 r10=0.6722 r20=0.6760 final=0.6760 edges=13216

@@ -1,0 +1,72 @@
+{
+  "rho": 0.15,
+  "seed": 0,
+  "tag": "smoke_rho0.15_seed0",
+  "recipe": {
+    "algo": "EO",
+    "ce": 0,
+    "iters": 4,
+    "e_lr": 0.005,
+    "w_lr": 0.0001,
+    "epochs": 1,
+    "batch_size": 64,
+    "optimizer": "torch.optim.Adam(pc.layers.parameters(), lr=w_lr)",
+    "weight_decay": 0.0,
+    "limit_train": 1.0
+  },
+  "architecture": "20-16-16-1 (tanh hidden, linear output)",
+  "init": "MyLinear orthogonal(gain=relu) + zero bias",
+  "loss": "MSE (0.5 * sum, as in pc_e.PCE.class_loss)",
+  "metric": "pooled R2 on test (20000 samples)",
+  "n_params": 145,
+  "edge_counts": {
+    "W1": 51,
+    "W2": 45,
+    "W3": 16,
+    "total_masked_layers": 96,
+    "total_all_layers": 112
+  },
+  "connectivity": {
+    "W1_every_hidden_in": true,
+    "W1_every_input_out": true,
+    "W2_every_unit_in": true,
+    "W2_every_unit_out": true,
+    "W1_min_indeg": 1,
+    "W1_min_outdeg": 1,
+    "W2_min_indeg": 1,
+    "W2_min_outdeg": 1
+  },
+  "device": "cuda",
+  "fit_seconds": 15.14,
+  "epoch_losses": [
+    {
+      "epoch": 1,
+      "train_loss_epoch": 0.5486870334148407,
+      "E_local_epoch": 35.115970138549805,
+      "E_errors_epoch": 35.977778230285644
+    }
+  ],
+  "test": {
+    "mse": 1.1115470703125,
+    "r2_pooled": 0.07683771651718119,
+    "n": 20000,
+    "y_pred_mean": 0.008875144645571709,
+    "y_pred_std": 0.31233465671539307
+  },
+  "val": {
+    "mse": 1.07784921875,
+    "r2_pooled": 0.08039373551239137,
+    "n": 20000,
+    "y_pred_mean": 0.008144032210111618,
+    "y_pred_std": 0.3176001012325287
+  },
+  "train": {
+    "mse": 1.082817578125,
+    "r2_pooled": 0.08208009873222011,
+    "n": 80000,
+    "y_pred_mean": 0.007476444821804762,
+    "y_pred_std": 0.31217196583747864
+  },
+  "test_r2_over_r2max": 0.09039731354962492,
+  "diverged": false
+}

@@ -1,0 +1,18 @@
+﻿TIME=17:28:49
+A_seed0.json 7920 16:14:54
+A_seed1.json 7920 16:43:49
+A_seed2.json 7932 17:12:51
+B_seed0.json 6980 16:22:20
+B_seed1.json 6976 16:50:42
+B_seed2.json 6989 17:20:11
+C_seed0.json 7909 16:29:46
+C_seed1.json 7912 16:58:07
+C_seed2.json 7899 17:27:33
+D_seed0.json 6864 16:36:58
+D_seed1.json 6847 17:05:30
+TAIL:
+start: 13216 edges (100.00%), per layer [12544, 256, 256, 160]
+  r00 acc=0.7144 E=0.3186 edges=13216
+  r01 acc=0.7367 E=0.1646 edges=13216
+  r02 acc=0.7460 E=0.1476 edges=13216
+PYCOUNT=2

@@ -1,0 +1,18 @@
+calib40_rho0.2_elr0.001_seed0.json e_lr=0.001 seed=0 r2=0.75035 last_loss=0.1253 min_loss=0.1253 at_ep=39 rebound=False
+   loss every 4 ep: 0.547 0.338 0.294 0.245 0.219 0.201 0.186 0.168 0.147 0.133 0.125
+calib40_rho0.2_elr0.001_seed1.json e_lr=0.001 seed=1 r2=0.80397 last_loss=0.0993 min_loss=0.0993 at_ep=39 rebound=False
+   loss every 4 ep: 0.530 0.344 0.328 0.275 0.227 0.197 0.161 0.134 0.118 0.106 0.099
+calib40_rho0.2_elr0.001_seed2.json e_lr=0.001 seed=2 r2=0.77654 last_loss=0.1049 min_loss=0.1049 at_ep=39 rebound=False
+   loss every 4 ep: 0.575 0.335 0.312 0.264 0.218 0.181 0.154 0.137 0.123 0.112 0.105
+calib40_rho0.2_elr0.002_seed0.json e_lr=0.002 seed=0 r2=0.73752 last_loss=0.0003 min_loss=0.0003 at_ep=39 rebound=False
+   loss every 4 ep: 0.535 0.324 0.276 0.222 0.190 0.161 0.116 0.035 0.002 0.000 0.000
+calib40_rho0.2_elr0.002_seed1.json e_lr=0.002 seed=1 r2=0.80122 last_loss=0.0309 min_loss=0.0309 at_ep=39 rebound=False
+   loss every 4 ep: 0.519 0.332 0.310 0.246 0.196 0.159 0.119 0.093 0.073 0.052 0.031
+calib40_rho0.2_elr0.002_seed2.json e_lr=0.002 seed=2 r2=0.74897 last_loss=0.0393 min_loss=0.0003 at_ep=35 rebound=True
+   loss every 4 ep: 0.565 0.325 0.297 0.241 0.185 0.132 0.066 0.006 0.000 0.001 0.039
+calib40_rho0.2_elr0.005_seed0.json e_lr=0.005 seed=0 r2=0.73769 last_loss=0.0010 min_loss=0.0009 at_ep=29 rebound=True
+   loss every 4 ep: 0.500 0.271 0.179 0.036 0.002 0.001 0.009 0.001 0.001 0.001 0.001
+calib40_rho0.2_elr0.005_seed1.json e_lr=0.005 seed=1 r2=0.72694 last_loss=0.0029 min_loss=0.0008 at_ep=24 rebound=True
+   loss every 4 ep: 0.487 0.285 0.220 0.112 0.025 0.002 0.001 0.050 0.013 0.003 0.003
+calib40_rho0.2_elr0.005_seed2.json e_lr=0.005 seed=2 r2=0.73646 last_loss=0.0022 min_loss=0.0009 at_ep=20 rebound=True
+   loss every 4 ep: 0.535 0.287 0.228 0.075 0.003 0.001 0.025 0.006 0.002 0.002 0.002
